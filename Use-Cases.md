@@ -12,7 +12,7 @@ Basic Flow:
 - user enters in emotional state
 - user may enter in a trigger
 - user may enter in a social situation
-- user clicks "save" and the system adds the mood event to the mood history 
+- user chooses to save the mood event and the system adds the mood event to the mood history 
 
 **01.02.01**
 
@@ -40,10 +40,10 @@ Use Case Name: ViewMoodEvent
 
 Goal: view a given mood event and all its available details
 
-Trigger: user clicks on a mood event from the mood list (maybe)
+Trigger: user selects a mood event from the mood collection (maybe)
 
 Postcondition: on success, the details of a mood event are displayed
 
 Basic Flow:
-- user clicks on a mood event
+- user selects a mood event
 - the system displays the mood event and its details (emotional state, optional trigger, optional social situation)
