@@ -8,8 +8,8 @@ Precondition:
 
 Postcondition: 
 
-Basic Flow
+Basic Flow:
 - user enters in emotional state
 - user may enter in a trigger
 - user may enter in a social situation
-- user clicks "save" and the system adds the mood event to the mood history \n
+- user clicks "save" and the system adds the mood event to the mood history 
