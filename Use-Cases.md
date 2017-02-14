@@ -6,8 +6,6 @@ Goal: add mood event to user's mood history
 
 Trigger: User chooses the add emotional state option
 
-Precondition: 
-
 Postcondition: On success, a new emotional state is added to the user's mood history 
 
 Basic Flow:
