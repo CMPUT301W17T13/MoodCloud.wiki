@@ -1,4 +1,4 @@
-Profile: A representation of an individual that uses MoodCloud that is identified with (distinguished from other profiles with) a username
+Profile: A representation of an individual that is identified with (distinguished from other profiles with) a username
 
 User: An individual that has a profile for MoodCloud
 
