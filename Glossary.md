@@ -1,6 +1,6 @@
 Emotional state: Means exactly the same thing as "mood" in this context
 
-Mood: The way an individual feels emotionally (eg. happy, angry, sad)
+Mood: The way an individual feels emotionally (eg. happy, angry, sad) or the way this is represented by MoodCloud
 
 Profile: A representation of an individual that is identified with (distinguished from other profiles with) a username
 
