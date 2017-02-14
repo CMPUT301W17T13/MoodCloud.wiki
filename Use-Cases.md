@@ -1,8 +1,13 @@
-01.01.01 \n
-Use Case Name: AddMoodEvent \n
-Goal: add mood event to user's mood history \n
-Precondition: \n
-Postcondition: \n
+01.01.01 
+
+Use Case Name: AddMoodEvent 
+
+Goal: add mood event to user's mood history
+
+Precondition: 
+
+Postcondition: 
+
 Basic Flow
 - user enters in emotional state
 - user may enter in a trigger
