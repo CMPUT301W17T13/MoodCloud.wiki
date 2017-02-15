@@ -75,4 +75,34 @@ Alternative Flow:
 - The system does not update the mood event
 - The system goes back to the mood event detail view
 
- **05.04.01**
+**05.04.01**
+
+Use Case Name: ShowRecentWeek
+
+Goal: User filters his following list to show the mood in the recent week 
+
+Trigger: User selects the show recent week option in the filter option when viewing his following list
+
+Precondition: User already has followed another user's mood event that is in the recent week
+
+Postcondition: On success, other users' mood event in the recent week will be displayed in the following list 
+
+Exception: If user's following list is empty or no mood event posted in the recent week, 1. Show a message that tells the user no result is found, 2. return to the original following list  
+
+**05.05.01**
+
+Use Case Name: ShowOneEmotion
+
+Goal: User filters his following list to only show mood with one type of emotion
+
+Trigger: User selects the choose emotion option in the filter option when viewing his following list
+
+Precondition: User has a non-empty following list, and the the mood contains the emotion user wants is in the list
+
+Postcondition: On success, other user's mood event with this particular emotion will be displayed
+
+Exception: If user's following list is empty or no mood event posted has the emotion user wants, 1. Show a message that tells the user no result is found, 2. return to the original following list
+
+**05.06.01**
+
+Use Case Name: 
