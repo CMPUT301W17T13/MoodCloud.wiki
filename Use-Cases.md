@@ -99,6 +99,19 @@ Goals: User expresses the reason why for a mood event with a brief explanation
 
 Trigger: The user selects this edit text field when creating or editing a mood 
 
+Precondition: User is creating or editing a mood event and that mood event is owned by them
+
+Postcondition: The explanation is added to that mood event
+
+Basic Flow:
+- User selects the edit text explanation field
+- User writes their explanation
+- System checks if the explanation is appropriate (no more than 20 characters or 3 words)
+- System updates the mood event with the explanation
+
+Exceptions:
+- If the system deems the explanation inappropriate, the system tells the user to change the explanation
+
 **05.04.01**
 
 Use Case Name: ShowRecentWeek
