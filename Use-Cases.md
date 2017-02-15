@@ -148,6 +148,32 @@ Exceptions:
 - the system discards the image and asks the user to select a smaller sized image
 - (or the system could automatically change the size of the image if a large image is selected)
 
+**02.04.01**
+
+Use Case Name: MoodEventSocialSituation
+
+Goal: User specifies the social situation for one of their mood events
+
+Trigger: The user is creating or editing a mood event
+
+Postcondition: The mood event is updated with a social situation
+
+Constraints: A user may select one of the given social situations
+- alone
+- with one other person
+- with two to several people
+- with a crowd
+
+Basic Flow:
+- The system provides the above mentioned options
+- The user selects one of the options
+- The system saves the selected option to the mood event
+
+Alternative Flow:
+- The user may select to not have a social situation
+- The system removes the original social situation (if one existed previously)
+- Or the system does not add a social situation (if none existed previously)
+
 **05.04.01**
 
 Use Case Name: ShowRecentWeek
