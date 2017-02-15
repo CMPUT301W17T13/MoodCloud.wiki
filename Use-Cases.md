@@ -75,6 +75,22 @@ Alternative Flow:
 - The system does not update the mood event
 - The system goes back to the mood event detail view
 
+**01.06.01**
+
+Use Case Name: DeleteMoodEvent
+
+Goal: User deletes a mood event of theirs from their mood history
+
+Triggers: User selects the delete event option when in the detailed mood event view
+
+Precondition: The mood event is owned by the user
+
+Postcondition: On success, the mood event is removed from the user's mood history
+
+Basic Flow:
+- On the detailed mood event view, the user selects the delete option
+- The system removes the mood event from the user mood history
+
 **05.04.01**
 
 Use Case Name: ShowRecentWeek
