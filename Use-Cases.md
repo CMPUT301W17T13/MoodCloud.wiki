@@ -115,7 +115,7 @@ Constraints:
 Exceptions:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
-**02.02.01**
+**02.02.01** and **02.03.01**
 
 Use Case Name: MoodEventPhotograph
 
@@ -139,6 +139,14 @@ Alternative Flow:
 - If the user selects to change the photo, the old photo is discarded 
 - The system prompts the user to upload a photo
 - The system updates the mood event to include the new photograph
+
+Constraints:
+- the storage for each image is to be under 65536 bytes
+
+Exceptions:
+- if the storage for the selected image is over 65536 bytes then
+- the system discards the image and asks the user to select a smaller sized image
+- (or the system could automatically change the size of the image if a large image is selected)
 
 **05.04.01**
 
