@@ -23,12 +23,12 @@ Alternative Flow:
 Use Case Name: EmotionalStates
 
 Qualities: Emotional States (at least)
-- anger
+- anger = red
 - confusion
-- disgust
+- disgust = green
 - fear
-- happiness
-- sadness
+- happiness = yellow
+- sadness = blue
 - shame
 - surprise
 
