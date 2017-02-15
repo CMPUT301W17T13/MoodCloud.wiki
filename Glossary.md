@@ -1,12 +1,12 @@
 Emotional state: Means exactly the same thing as "mood" in this context
 
-Mood: The way an individual feels emotionally (eg. happy, angry, sad) or the way this is represented by MoodCloud
+Mood: The way an individual feels emotionally (eg. happy, angry, sad) or the representation of this in MoodCloud
 
-Mood Event:
+Mood Event: A combination of a mood, its date and time of occurrence, and its trigger
 
 Profile: A representation of an individual that is identified with (distinguished from other profiles with) a username
 
-Trigger: The event or thought that caused an emotional state or how that event or thought is represented by MoodCloud
+Trigger: The event or thought that caused an emotional state or the representation of this in MoodCloud
 
 User: An individual that has a profile for MoodCloud
 
