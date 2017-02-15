@@ -115,6 +115,31 @@ Constraints:
 Exceptions:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
+**02.02.01**
+
+Use Case Name: MoodEventPhotograph
+
+Goal: User expresses the reason why for a mood event using a photograph
+
+Trigger: User selects to add photo when creating or editing a mood event
+
+Precondition: User is creating or editing a mood event that is owned by them
+
+Postcondition: A photograph is added to the details of that mood event
+
+Basic Flow:
+- User selects to add a photograph
+- System checks if the mood event already has a photograph
+- If the mood event doesn't have a photograph, the system prompts the user to upload a photo
+- The system updates the mood event to include the selected photograph
+
+Alternative Flow:
+- If the mood event already has a photograph, the system asks the user if they would like to change the photo
+- If the user selects to keep the photo, the system does not update the mood event photo attribute
+- If the user selects to change the photo, the old photo is discarded 
+- The system prompts the user to upload a photo
+- The system updates the mood event to include the new photograph
+
 **05.04.01**
 
 Use Case Name: ShowRecentWeek
