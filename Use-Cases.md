@@ -14,6 +14,10 @@ Basic Flow:
 - user may enter in a social situation
 - user chooses to save the mood event and the system adds the mood event to the mood history 
 
+Alternative Flow:
+- the user may also choose to cancel
+- the system does not save the mood event and goes back to the previous view
+
 **01.02.01**
 
 Use Case Name: EmotionalStates
