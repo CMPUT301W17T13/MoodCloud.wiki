@@ -87,7 +87,9 @@ Precondition: User already has followed another user's mood event that is in the
 
 Postcondition: On success, other users' mood event in the recent week will be displayed in the following list 
 
-Exception: If user's following list is empty or no mood event posted in the recent week, 1. Show a message that tells the user no result is found, 2. return to the original following list  
+Exception: If user's following list is empty or no mood event posted in the recent week 
+           1. Show a message that tells the user no result is found 
+           2. return to the original following list  
 
 **05.05.01**
 
@@ -98,11 +100,116 @@ Goal: User filters his following list to only show mood with one type of emotion
 Trigger: User selects the choose emotion option in the filter option when viewing his following list
 
 Precondition: User has a non-empty following list, and the the mood contains the emotion user wants is in the list
+              User also knows the types of emotions      
 
 Postcondition: On success, other user's mood event with this particular emotion will be displayed
 
-Exception: If user's following list is empty or no mood event posted has the emotion user wants, 1. Show a message that tells the user no result is found, 2. return to the original following list
+Basic Flow:
+-User selects the choose motion option in the filter option
+-User type the emotion he wants and press enter
+
+Exception: If user's following list is empty or no mood event posted has the emotion user wants 
+           1. show a message that tells the user no result is found 
+           2. return to the original following list
 
 **05.06.01**
 
-Use Case Name: 
+Use Case Name: ShowWord
+
+Goal: User filter his following list to only display the moods that has explanation in words
+
+Trigger: User selects the show mood with word option in the filter option when viewing his following list
+
+Precondition: User has a non-empty following list, and some moods in the following list has word explanation
+
+Postcondition: On success, other user's mood with word explanation will be displayed
+
+Exception: If user's following list is empty or no mood has word explanation 
+           1. show a message that tells the user no result is found
+           2. return to the original following list
+
+**06.01.01**
+
+Use Case Name: AttachLocation
+
+Goal: User can choose to add his current location attach to the mood event that is about to be save in the mood history
+
+Trigger: User selects to enter his current location in the add emotional state option
+
+Postcondition: On success, user's mood event with current location as well as other details are displayed
+
+**06.02.01**
+
+Use Case Name: MoodMap
+
+Goal: User can choose to view a map that contains and display all other users' mood event with their location in his following list
+
+Trigger: User selects the view map option in the filter option
+
+Precondition: User has a non-empty following list, and some moods in the following list has other users' current location
+
+Postcondition: On success, a map that contains and display all other users' mood event with their location will show up
+
+Exception: If user's following list is empty or no mood has location 
+           1. show a message that tells the user no result is found
+           2. return to the original following list
+
+**06.03.01**
+
+Use Case Name: MoodNameMap
+
+Goal: An expansion of the MoodMap use case
+      Now the map also display the names of other users as well as their mood event
+
+Trigger: User selects the view map option in the filter option, and select the view name also option
+
+Precondition: User has a non-empty following list, and some moods in the following list has other users' current location
+
+Postcondition: On success, a map that contains and display all other users' mood event with their location and their name will show up
+
+Exception: If user's following list is empty or no mood has location 
+           1. show a message that tells the user no result is found
+           2. return to the original following list
+
+**06.04.01**
+
+Use Case Name: MoodMapDistance
+
+Goal: An expansion of the MoodMap use case
+      Now the map only displays the most recent mood of other users that have locations within 5km of the user's current location        
+
+Trigger: User selects the view map option in the filter option, and select most recent option and the distance option
+
+Precondition: User has a non-empty following list, and some moods in the following list has other users' current location
+
+Postcondition: On success, a map that contains and display all other users' most recent mood event within 5km of user's   current location
+
+Exception: If user's following list is empty or no mood has location or no mood within 5km
+           1. show a message that tells the user no result is found
+           2. return to the original following list
+
+**07.01.01**
+
+Use Case Name:EditOffline
+
+Goal: An expansion of EditMood and DeleteMood use cases
+      Now the user can do the edit and delete activities offline and the updates will automatically be uploaded once user is connected
+
+Trigger: User selects the edit option when viewing a mood event (which is theirs)
+         User selects the delete option when viewing a mood event (which is theirs) 
+
+Precondition: The user must be the owner of the mood event
+
+Postcondition: On success, the new formatted mood event is saved locally and will be uploaded as user become connected 
+
+Basic Flow:
+- The system shows the current values of the mood event attributes
+- The system alters the user that he is editing offline
+- The user may change any of the attributes or delete the mood event
+- The system saves the updates of mood event attributes locally when the user selects save
+- The system goes back to the mood event detail view
+
+Alternative Flow:
+- The user may also choose to cancel 
+- The system does not save the updates of the mood event locally
+- The system goes back to the mood event detail view       
