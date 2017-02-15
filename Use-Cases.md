@@ -208,7 +208,7 @@ Exception: If user's following list is empty or no mood has location or no mood 
 
 Use Case Name: EditOffline
 
-Goal: An expansion of EditMood and DeleteMood use cases
+Goal: An expansion of EditMood and DeleteMoodEvent use cases
       Now the user can do the edit and delete activities offline and the updates will automatically be uploaded once user is connected
 
 Trigger: User selects the edit option when viewing a mood event (which is theirs)
