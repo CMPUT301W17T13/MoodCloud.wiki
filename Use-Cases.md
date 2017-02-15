@@ -109,6 +109,9 @@ Basic Flow:
 - System checks if the explanation is appropriate (no more than 20 characters or 3 words)
 - System updates the mood event with the explanation
 
+Constraints:
+- Text must be no more than 20 characters or 3 words
+
 Exceptions:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
