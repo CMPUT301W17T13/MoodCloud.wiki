@@ -174,6 +174,170 @@ Alternative Flow:
 - The system removes the original social situation (if one existed previously)
 - Or the system does not add a social situation (if none existed previously)
 
+**3.01.01**
+
+Use Case Name: CreateProfileUsername
+
+Goal: user creates a profile with a unique username identifier
+
+Trigger: User chooses the submit option from the profile creation page
+
+Precondition: User has a unique username chosen
+
+Postcondition: Profile is created
+
+Basic Flow:
+- User navigates to profile creation/login 
+- System prompts username input
+- User submits username
+- System creates profile
+
+Exception: If the submitted username is not available
+           1. Display massage alerting the user that the chosen username is taken
+           
+**4.01.01**
+
+Use Case Name: ShowMoodHistory
+
+Goal: Display user's posted mood events, ordered from most recent to least recent
+
+Trigger: User navigates to home page ("news feed" page)
+
+Precondition: user has an account
+
+Postcondition: posted mood events displayed in correct sorted order
+
+Exception: User has no posted mood events to display
+           1. Empty list is displayed in home page
+           
+**4.02.01**
+
+Use Case Name: FilterHistoryByWeek
+
+Goal: Mood event history list filtered to show only events from the most recent week
+
+Trigger: User selects the filter option for most recent week on posted mood event list
+
+Precondition: user has an account
+
+Postcondition: User's posted mood events from the most recent week are displayed on the user's mood event list
+
+Basic Flow:
+- User selects the filter mood events option from the mood event history page
+- Prompted to select filter type/scope
+- User selects recent week option
+- System updates list of displayed mood events
+
+Exception: User has no posted mood events from the most recent week to display
+           1. Empty list is displayed in home page
+           
+**4.03.01**
+
+Use Case Name: FilterHistoryByMood
+
+Goal: Mood event history list filtered to show only events with a certain emotional state
+
+Trigger: User selects the filter option for specific emotional state on posted mood event list
+
+Precondition: user has an account, user has a chosen emotional state by which to filter
+
+Postcondition: User's posted mood events with the specified associated emotional state are displayed on the user's mood event list
+
+Basic Flow:
+- User selects the filter mood events option from the mood event history page
+- Prompted to select filter type/scope
+- User selects specific emotional state option
+- Prompted to select a specific emotional state
+- User selects state
+- System updates list of displayed mood events
+
+Constraints: user may select one of the emotional states from 1.02.01
+
+Exception: User has no posted mood events associated with the specified emotional state
+           1. Empty list is displayed in the home page
+           
+**4.04.01**
+
+Use Case Name: FilterHistoryByReasonWord
+
+Goal: Mood event history list filtered to show only events containing a specified word in the reason why text
+
+Trigger: User selects the filter option for reason why text word
+
+Precondition: user has an account, user has a chosen reason why text word by which to filter
+
+Postcondition: User's posted mood events with reason why text containing the specified word are displayed on the user's mood event list
+
+Basic Flow:
+- User selects the filter mood events option from the mood event history page
+- Prompted to select filter type/scope
+- User selects reason why text word option
+- Prompted to enter a search keyword
+- User enters word
+- System updates list of displayed mood events
+
+Constraints: search term can be no more than 15 characters or one word
+
+Exception: User has no posted mood events with reason why text containing the specified word
+           1. Empty list is displayed
+           
+**5.01.01**
+
+Use Case Name: SendFollowRequest
+
+Goal: request to follow mood event updates sent from one user to another
+
+Trigger: user selects "request to follow" option on another user's account
+
+Precondition: user knows username of user to follow (or can find username through search)
+
+Postcondition: follow request sent from one user to another
+
+Basic Flow:
+- User selects the search option
+- Prompted to enter username or keyword to use to search users
+- User enters username or keyword
+- System displays list of matching users (or search hits)
+- User selects "request follow" option on desired item
+- System sends follow request, "request sent" notification displayed
+
+**5.02.01**
+
+Use Case Name: ConfirmFollowRequest
+
+Goal: user confirms request from another user to follow their recent mood event updates 
+
+Trigger: user selects confirm option beside selected follow request
+
+Precondition: another user has sent a request to follow the user's recent mood event updates
+
+Postcondition: requesting user is allowed to follow user's recent mood event updates
+
+Basic Flow:
+- User navigates to "follow requests" 
+- System displays active follow requests with usernames of requesters and confirm or deny options
+- User selects confirm option
+- Request is removed from list of active follow requests, updates are now available to following user
+
+Alternate Flow:
+- User selects deny option
+- Request is removed from list of active follow requests, updates are not made available to following user
+
+**5.03.01**
+
+Use Case Name: ShowFollowingUpdates
+
+Goal: Display all mood events posted by followed users in order from most recent to least recent
+
+Trigger: User navigates to "followed user updates" 
+
+Precondition: user has an account
+
+Postcondition: updates from followed users are displayed in correct order
+
+Exception: user has not followed any other users
+           1. Empty list is displayed
+
 **05.04.01**
 
 Use Case Name: ShowRecentWeek
