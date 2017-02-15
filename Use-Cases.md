@@ -190,7 +190,7 @@ Exception: If user's following list is empty or no mood has location or no mood 
 
 **07.01.01**
 
-Use Case Name:EditOffline
+Use Case Name: EditOffline
 
 Goal: An expansion of EditMood and DeleteMood use cases
       Now the user can do the edit and delete activities offline and the updates will automatically be uploaded once user is connected
