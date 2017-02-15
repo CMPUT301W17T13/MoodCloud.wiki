@@ -91,6 +91,14 @@ Basic Flow:
 - On the detailed mood event view, the user selects the delete option
 - The system removes the mood event from the user mood history
 
+**02.01.01**
+
+Use Case Name: MoodEventExplanation
+
+Goals: User expresses the reason why for a mood event with a brief explanation
+
+Trigger: The user selects this edit text field when creating or editing a mood 
+
 **05.04.01**
 
 Use Case Name: ShowRecentWeek
