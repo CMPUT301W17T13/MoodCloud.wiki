@@ -4,4 +4,4 @@ Will put UI mockup here
 
 # Storyboard
 
-![](http://imgur.com/a/BkTCB)
+![Mood_Cloud_Story_Board](https://ibb.co/nfj4Ov)
