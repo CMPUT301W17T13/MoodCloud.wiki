@@ -6,6 +6,14 @@
 * To do: weekly schedule
 * Note: I'm thinking we should at least figure out how to send follow requests ([[05.01.01|Use-Cases#05-01-01]]) earlier even if no other follower functionality is implemented until later
 
+## Week 1
+
+## Week 2
+
+## Week 3
+
+## Unassigned
+
 - [ ] [[01.01.01|Use-Cases#01-01-01]] **AddMoodEvent**
 - [ ] [[01.02.01|Use-Cases#01-02-01]] **EmotionalStates**
 
