@@ -1,6 +1,7 @@
 # Deadline 1: Half-Way Prototype
 
-* Monday, 13 March 2017
+**Monday, 13 March 2017**
+
 * Working prototype with about half the requirements
 * Note: I'm thinking we should at least figure out how to send follow requests ([[05.01.01|Use-Cases#05-01-01]]) earlier even if no other follower functionality is implemented until later
 
@@ -19,7 +20,8 @@
 
 # Deadline 2: Final Prototype
 
-* Monday, 3 April 2017
+**Monday, 3 April 2017**
+
 * Note: I'm pushing all filter stuff here (among other things)
 
 [[01.03.01|Use-Cases#01-03-01]]<br>
