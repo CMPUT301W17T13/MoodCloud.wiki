@@ -10,7 +10,7 @@
 
 **Username:** "An identification used by a person with access to a computer, network, or online service"[<sup>4</sup>][4] \(specifically, a unique textual ID)
 
-**User Profile/Profile:** "A collection of information or data about the habits, preferences, etc., of a user"[<sup>5</sup>][5]
+**User Profile/Profile:** "A collection of information or data about the habits, preferences, etc., of a user"[<sup>5</sup>][5] (of MoodCloud)
 
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
