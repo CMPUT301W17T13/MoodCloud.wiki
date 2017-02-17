@@ -1,4 +1,4 @@
-**01.01.01**
+<a name="01-01-01" />**01.01.01**
 
 Use Case Name: AddMoodEvent 
 
@@ -18,7 +18,7 @@ Alternative Flow:
 - the user may also choose to cancel
 - the system does not save the mood event and goes back to the previous view
 
-**01.02.01**
+<a name="01-02-01" />**01.02.01**
 
 Use Case Name: EmotionalStates
 
@@ -32,13 +32,13 @@ Qualities: Emotional States (at least)
 - shame
 - surprise
 
-**01.03.01**
+<a name="01-03-01" />**01.03.01**
 
 Use Case Name: EmotionalDepiction
 
 Qualities: In all views, emotional states can be distinguished by consistent emoticons and colours
 
-**01.04.01**
+<a name="01-04-01" />**01.04.01**
 
 Use Case Name: ViewMoodEvent
 
@@ -52,7 +52,7 @@ Basic Flow:
 - user selects a mood event
 - the system displays the mood event and its details (emotional state, optional trigger, optional social situation)
 
-**01.05.01**
+<a name="01-05-01" />**01.05.01**
 
 Use Case Name: EditMood
 
@@ -75,7 +75,7 @@ Alternative Flow:
 - The system does not update the mood event
 - The system goes back to the mood event detail view
 
-**01.06.01**
+<a name="01-06-01" />**01.06.01**
 
 Use Case Name: DeleteMoodEvent
 
@@ -91,7 +91,7 @@ Basic Flow:
 - On the detailed mood event view, the user selects the delete option
 - The system removes the mood event from the user mood history
 
-**02.01.01**
+<a name="02-01-01" />**02.01.01**
 
 Use Case Name: MoodEventExplanation
 
@@ -115,7 +115,7 @@ Constraints:
 Exceptions:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
-**02.02.01** and **02.03.01**
+<a name="02-02-01" />**02.02.01** and <a name="02-03-01" />**02.03.01**
 
 Use Case Name: MoodEventPhotograph
 
@@ -148,7 +148,7 @@ Exceptions:
 - the system discards the image and asks the user to select a smaller sized image
 - (or the system could automatically change the size of the image if a large image is selected)
 
-**02.04.01**
+<a name="02-04-01" />**02.04.01**
 
 Use Case Name: MoodEventSocialSituation
 
@@ -174,7 +174,7 @@ Alternative Flow:
 - The system removes the original social situation (if one existed previously)
 - Or the system does not add a social situation (if none existed previously)
 
-**3.01.01**
+<a name="03-01-01" />**03.01.01**
 
 Use Case Name: CreateProfileUsername
 
@@ -195,7 +195,7 @@ Basic Flow:
 Exception: If the submitted username is not available
            1. Display massage alerting the user that the chosen username is taken
            
-**4.01.01**
+<a name="04-01-01" />**04.01.01**
 
 Use Case Name: ShowMoodHistory
 
@@ -210,7 +210,7 @@ Postcondition: posted mood events displayed in correct sorted order
 Exception: User has no posted mood events to display
            1. Empty list is displayed in home page
            
-**4.02.01**
+<a name="04-02-01" />**4.02.01**
 
 Use Case Name: FilterHistoryByWeek
 
@@ -231,7 +231,7 @@ Basic Flow:
 Exception: User has no posted mood events from the most recent week to display
            1. Empty list is displayed in home page
            
-**4.03.01**
+<a name="04-03-01" />**4.03.01**
 
 Use Case Name: FilterHistoryByMood
 
@@ -256,7 +256,7 @@ Constraints: user may select one of the emotional states from 1.02.01
 Exception: User has no posted mood events associated with the specified emotional state
            1. Empty list is displayed in the home page
            
-**4.04.01**
+<a name="04-04-01" />**4.04.01**
 
 Use Case Name: FilterHistoryByReasonWord
 
@@ -281,7 +281,7 @@ Constraints: search term can be no more than 15 characters or one word
 Exception: User has no posted mood events with reason why text containing the specified word
            1. Empty list is displayed
            
-**5.01.01**
+<a name="05-01-01" />**5.01.01**
 
 Use Case Name: SendFollowRequest
 
@@ -301,7 +301,7 @@ Basic Flow:
 - User selects "request follow" option on desired item
 - System sends follow request, "request sent" notification displayed
 
-**5.02.01**
+<a name="05-02-01" />**5.02.01**
 
 Use Case Name: ConfirmFollowRequest
 
@@ -323,7 +323,7 @@ Alternate Flow:
 - User selects deny option
 - Request is removed from list of active follow requests, updates are not made available to following user
 
-**5.03.01**
+<a name="05-03-01" />**5.03.01**
 
 Use Case Name: ShowFollowingUpdates
 
@@ -338,7 +338,7 @@ Postcondition: updates from followed users are displayed in correct order
 Exception: user has not followed any other users
            1. Empty list is displayed
 
-**05.04.01**
+<a name="05-04-01" />**05.04.01**
 
 Use Case Name: ShowRecentWeek
 
@@ -354,7 +354,7 @@ Exception: If user's following list is empty or no mood event posted in the rece
            1. Show a message that tells the user no result is found 
            2. return to the original following list  
 
-**05.05.01**
+<a name="05-05-01" />**05.05.01**
 
 Use Case Name: ShowOneEmotion
 
@@ -375,7 +375,7 @@ Exception: If user's following list is empty or no mood event posted has the emo
            1. show a message that tells the user no result is found 
            2. return to the original following list
 
-**05.06.01**
+<a name="05-06-01" />**05.06.01**
 
 Use Case Name: ShowWord
 
@@ -391,7 +391,7 @@ Exception: If user's following list is empty or no mood has word explanation
            1. show a message that tells the user no result is found
            2. return to the original following list
 
-**06.01.01**
+<a name="06-01-01" />**06.01.01**
 
 Use Case Name: AttachLocation
 
@@ -401,7 +401,7 @@ Trigger: User selects to enter his current location in the add emotional state o
 
 Postcondition: On success, user's mood event with current location as well as other details are displayed
 
-**06.02.01**
+<a name="06-02-01" />**06.02.01**
 
 Use Case Name: MoodMap
 
@@ -417,7 +417,7 @@ Exception: If user's following list is empty or no mood has location
            1. show a message that tells the user no result is found
            2. return to the original following list
 
-**06.03.01**
+<a name="06-03-01" />**06.03.01**
 
 Use Case Name: MoodNameMap
 
@@ -434,7 +434,7 @@ Exception: If user's following list is empty or no mood has location
            1. show a message that tells the user no result is found
            2. return to the original following list
 
-**06.04.01**
+<a name="06-04-01" />**06.04.01**
 
 Use Case Name: MoodMapDistance
 
@@ -451,7 +451,7 @@ Exception: If user's following list is empty or no mood has location or no mood 
            1. show a message that tells the user no result is found
            2. return to the original following list
 
-**07.01.01**
+<a name="07-01-01" />**07.01.01**
 
 Use Case Name: EditOffline
 
