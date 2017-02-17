@@ -8,13 +8,13 @@ What we need before the first deadline:<br>
 [[03.01.01|Use-Cases#03-01-01]]<br>
 [[04.01.01|Use-Cases#04-01-01]]<br>
 [[05.01.01|Use-Cases#05-01-01]]<br>
-Note: I'm thinking we should at least figure out how to send follow requests earlier even if no other follower functionality is implemented until later
+Note: I'm thinking we should at least figure out how to send follow requests earlier even if no other follower functionality is implemented until later<br>
 [[06.01.01|Use-Cases#06-01-01]]<br>
 [[06.02.01|Use-Cases#06-02-01]]<br>
 [[06.03.01|Use-Cases#06-03-01]]<br>
 
 What we can push until the second deadline:<br>
-Note: I'm pushing all filter stuff here (among other things)
+Note: I'm pushing all filter stuff here (among other things)<br>
 [[01.03.01|Use-Cases#01-03-01]]<br>
 [[02.02.01|Use-Cases#02-02-01]] and [[02.03.01|Use-Cases#02-03-01]]<br>
 [[02.04.01|Use-Cases#02-04-01]]<br>
