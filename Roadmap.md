@@ -10,7 +10,6 @@
 
 - [ ] [[03.01.01|Use-Cases#03-01-01]] **CreateProfileUsername**
 - [ ] [[01.01.01|Use-Cases#01-01-01]] **AddMoodEvent**
-- [ ] [[01.02.01|Use-Cases#01-02-01]] **EmotionalStates**
 - [ ] [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 - [ ] [[02.01.01|Use-Cases#02-01-01]] **MoodEventExplanation**
 - [ ] [[04.01.01|Use-Cases#04-01-01]] **ShowMoodHistory**
@@ -20,6 +19,7 @@
 - [ ] [[01.05.01|Use-Cases#01-05-01]] **EditMood**
 - [ ] [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
 - [ ] [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
+- [ ] [[01.02.01|Use-Cases#01-02-01]] **EmotionalStates**
 
 ## Week 3 (Deadline 1)
 
