@@ -2,7 +2,7 @@
 
 **Emotional state:** Means exactly the same thing as "mood" in this context
 
-**Mood:** "A temporary state of mind or feeling" [1]
+**Mood:** "A temporary state of mind or feeling" [1] \(or the representation of this in MoodCloud)
 
 **Mood Event:** A combination of a mood, its date and time of occurrence, and its trigger
 
