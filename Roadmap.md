@@ -3,6 +3,7 @@
 **Monday, 13 March 2017**
 
 * Working prototype with about half the requirements
+* To do: weekly schedule
 * Note: I'm thinking we should at least figure out how to send follow requests ([[05.01.01|Use-Cases#05-01-01]]) earlier even if no other follower functionality is implemented until later
 
 [[01.01.01|Use-Cases#01-01-01]]<br>
