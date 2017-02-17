@@ -26,16 +26,16 @@
 * To do: weekly schedule
 * Note: I'm pushing all filter stuff here (among other things)
 
-- [ ] [[01.03.01|Use-Cases#01-03-01]]
-- [ ] [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]]
-- [ ] [[02.04.01|Use-Cases#02-04-01]]
-- [ ] [[04.02.01|Use-Cases#04-02-01]]
-- [ ] [[04.03.01|Use-Cases#04-03-01]]
-- [ ] [[04.04.01|Use-Cases#04-04-01]]
-- [ ] [[05.02.01|Use-Cases#05-02-01]]
-- [ ] [[05.03.01|Use-Cases#05-03-01]]
-- [ ] [[05.04.01|Use-Cases#05-04-01]]
-- [ ] [[05.05.01|Use-Cases#05-05-01]]
-- [ ] [[05.06.01|Use-Cases#05-06-01]]
-- [ ] [[06.04.01|Use-Cases#06-04-01]]
-- [ ] [[07.01.01|Use-Cases#07-01-01]]
+- [ ] [[01.03.01|Use-Cases#01-03-01]]**EmotionalDepiction**
+- [ ] [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]]**MoodEventPhotograph**
+- [ ] [[02.04.01|Use-Cases#02-04-01]]**MoodEventSocialSituation**
+- [ ] [[04.02.01|Use-Cases#04-02-01]]**FilterHistoryByWeek**
+- [ ] [[04.03.01|Use-Cases#04-03-01]]**FilterHistoryByMood**
+- [ ] [[04.04.01|Use-Cases#04-04-01]]**FilterHistoryByReasonWord**
+- [ ] [[05.02.01|Use-Cases#05-02-01]]**ConfirmFollowRequest**
+- [ ] [[05.03.01|Use-Cases#05-03-01]]**ShowFollowingUpdates**
+- [ ] [[05.04.01|Use-Cases#05-04-01]]**ShowRecentWeek**
+- [ ] [[05.05.01|Use-Cases#05-05-01]]**ShowOneEmotion**
+- [ ] [[05.06.01|Use-Cases#05-06-01]]**ShowWord**
+- [ ] [[06.04.01|Use-Cases#06-04-01]]**MoodMapDistance**
+- [ ] [[07.01.01|Use-Cases#07-01-01]]**EditOffline**
