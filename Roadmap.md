@@ -6,17 +6,17 @@
 * To do: weekly schedule
 * Note: I'm thinking we should at least figure out how to send follow requests ([[05.01.01|Use-Cases#05-01-01]]) earlier even if no other follower functionality is implemented until later
 
-- [ ] [[01.01.01|Use-Cases#01-01-01]]
-- [ ] [[01.02.01|Use-Cases#01-02-01]]
-- [ ] [[01.04.01|Use-Cases#01-04-01]]
-- [ ] [[01.05.01|Use-Cases#01-05-01]]
-- [ ] [[01.06.01|Use-Cases#01-06-01]]
-- [ ] [[02.01.01|Use-Cases#02-01-01]]
-- [ ] [[03.01.01|Use-Cases#03-01-01]]
-- [ ] [[04.01.01|Use-Cases#04-01-01]]
-- [ ] [[05.01.01|Use-Cases#05-01-01]]
-- [ ] [[06.01.01|Use-Cases#06-01-01]]
-- [ ] [[06.02.01|Use-Cases#06-02-01]]
+- [ ] [[01.01.01|Use-Cases#01-01-01]]**AddMoodEvent**
+- [ ] [[01.02.01|Use-Cases#01-02-01]]**EmotionalStates**
+- [ ] [[01.04.01|Use-Cases#01-04-01]]**ViewMoodEvent**
+- [ ] [[01.05.01|Use-Cases#01-05-01]]**EditMood**
+- [ ] [[01.06.01|Use-Cases#01-06-01]]**DeleteMoodEvent**
+- [ ] [[02.01.01|Use-Cases#02-01-01]]**MoodEventExplanation**
+- [ ] [[03.01.01|Use-Cases#03-01-01]]**CreateProfileUsername**
+- [ ] [[04.01.01|Use-Cases#04-01-01]]**ShowMoodHistory**
+- [ ] [[05.01.01|Use-Cases#05-01-01]]**SendFollowRequest**
+- [ ] [[06.01.01|Use-Cases#06-01-01]]**AttachLocation**
+- [ ] [[06.02.01|Use-Cases#06-02-01]]**MoodMap**
 - [ ] [[06.03.01|Use-Cases#06-03-01]]
 
 # Deadline 2: Final Prototype
