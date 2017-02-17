@@ -210,7 +210,7 @@ Postcondition: posted mood events displayed in correct sorted order
 Exception: User has no posted mood events to display
            1. Empty list is displayed in home page
            
-<a name="04-02-01" />**4.02.01**
+<a name="04-02-01" />**04.02.01**
 
 Use Case Name: FilterHistoryByWeek
 
@@ -231,7 +231,7 @@ Basic Flow:
 Exception: User has no posted mood events from the most recent week to display
            1. Empty list is displayed in home page
            
-<a name="04-03-01" />**4.03.01**
+<a name="04-03-01" />**04.03.01**
 
 Use Case Name: FilterHistoryByMood
 
@@ -256,7 +256,7 @@ Constraints: user may select one of the emotional states from 1.02.01
 Exception: User has no posted mood events associated with the specified emotional state
            1. Empty list is displayed in the home page
            
-<a name="04-04-01" />**4.04.01**
+<a name="04-04-01" />**04.04.01**
 
 Use Case Name: FilterHistoryByReasonWord
 
@@ -281,7 +281,7 @@ Constraints: search term can be no more than 15 characters or one word
 Exception: User has no posted mood events with reason why text containing the specified word
            1. Empty list is displayed
            
-<a name="05-01-01" />**5.01.01**
+<a name="05-01-01" />**05.01.01**
 
 Use Case Name: SendFollowRequest
 
