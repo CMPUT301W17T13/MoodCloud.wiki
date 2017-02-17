@@ -301,7 +301,7 @@ Basic Flow:
 - User selects "request follow" option on desired item
 - System sends follow request, "request sent" notification displayed
 
-<a name="05-02-01" />**5.02.01**
+<a name="05-02-01" />**05.02.01**
 
 Use Case Name: ConfirmFollowRequest
 
@@ -323,7 +323,7 @@ Alternate Flow:
 - User selects deny option
 - Request is removed from list of active follow requests, updates are not made available to following user
 
-<a name="05-03-01" />**5.03.01**
+<a name="05-03-01" />**05.03.01**
 
 Use Case Name: ShowFollowingUpdates
 
