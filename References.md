@@ -1,5 +1,10 @@
 # Similar Products
 
+Look for:
+* Products that show nearby users (and possibly some information about them)
+    - I think there's some kind of dating app like this, but I can't remember what it's called
+* Products used for mood tracking
+
 * [Twitter](https://twitter.com/?lang=en)
     - Has nothing to do with mood tracking, but...
     - Has following
