@@ -1,3 +1,7 @@
+# Storyboard
+
+![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/MoodCloud%20UI%20Mockup/MoodCloud%20StoryBoard%20(2).jpg)
+
 # UI Mockup
 
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/MoodCloud%20UI%20Mockup/CreateAccount%20Screen%20UI%20Mockup.jpg)
@@ -13,7 +17,3 @@
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/MoodCloud%20UI%20Mockup/SignIn%20Screen%20UI%20Mockup.jpg)
 
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/MoodCloud%20UI%20Mockup/ViewFollowingUser%20Screen%20UI%20Mockup.jpg)
-
-# Storyboard
-
-![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/MoodCloud%20UI%20Mockup/MoodCloud%20StoryBoard%20(2).jpg)
