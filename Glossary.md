@@ -8,7 +8,7 @@
 
 **Profile:** A representation of an individual that is identified with (distinguished from other profiles with) a username
 
-**Trigger:** " An event that is the cause of a particular action, process, or situation" [1] (in this context, the "situation" is a mood)
+**Trigger:** "An event that is the cause of a particular action, process, or situation" [1] (in this context, the "situation" is a mood)
 
 **User:** An individual that has a profile for MoodCloud
 
