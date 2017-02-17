@@ -2,7 +2,7 @@
 
 **Emotional state:** Means exactly the same thing as "mood" in this context
 
-**Mood:** The way an individual feels emotionally (eg. happy, angry, sad) or the representation of this in MoodCloud
+**Mood:** A temporary state of mind or feeling [1]
 
 **Mood Event:** A combination of a mood, its date and time of occurrence, and its trigger
 
@@ -16,6 +16,4 @@
 
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
-## References
-
-* English Oxford Dictionary: https://en.oxforddictionaries.com/
+[1]: https://en.oxforddictionaries.com/ "English Oxford Dictionary"
