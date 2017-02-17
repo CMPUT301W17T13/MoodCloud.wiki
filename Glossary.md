@@ -12,7 +12,7 @@
 
 **User:** An individual that has a profile for MoodCloud
 
-**Username:** A distinct sequence of characters used to identify profiles (used to distinguish between profiles)
+**Username:** "An identification used by a person with access to a computer, network, or online service" [1]
 
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
