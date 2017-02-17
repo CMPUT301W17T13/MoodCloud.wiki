@@ -1,3 +1,5 @@
+* To do: "The glossary entries should specify sources that are relevant to the domain of your application. For example, your definition of "user" should come from some external source, such as a reference (e.g. a dictionary) or well-known technology (e.g. amazon.com) that defines the term and that external source should not be discussing drug users, because that would be irrelevant to the domain of your app."
+
 **Emotional state:** Means exactly the same thing as "mood" in this context
 
 **Mood:** The way an individual feels emotionally (eg. happy, angry, sad) or the representation of this in MoodCloud
