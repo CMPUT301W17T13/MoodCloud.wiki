@@ -17,7 +17,7 @@
 - [ ] [[05.01.01|Use-Cases#05-01-01]]**SendFollowRequest**
 - [ ] [[06.01.01|Use-Cases#06-01-01]]**AttachLocation**
 - [ ] [[06.02.01|Use-Cases#06-02-01]]**MoodMap**
-- [ ] [[06.03.01|Use-Cases#06-03-01]]
+- [ ] [[06.03.01|Use-Cases#06-03-01]]**MoodNameMap**
 
 # Deadline 2: Final Prototype
 
