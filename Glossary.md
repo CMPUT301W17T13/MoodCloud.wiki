@@ -2,17 +2,17 @@
 
 **Emotional state:** Means exactly the same thing as "mood" in this context
 
-**Mood:** "A temporary state of mind or feeling" [1] \(or the representation of this in MoodCloud)
+**Mood:** "A temporary state of mind or feeling"[<sup>1</sup>][1] \(or the representation of this in MoodCloud)
 
 **Mood Event:** A combination of a mood, its date and time of occurrence, and its trigger
 
 **Profile:** A representation of an individual that is identified with (distinguished from other profiles with) a username
 
-**Trigger:** "An event that is the cause of a particular action, process, or situation" [1] \(in this context, the "situation" is a mood)
+**Trigger:** "An event that is the cause of a particular action, process, or situation"[<sup>1</sup>][1] \(in this context, the "situation" is a mood)
 
 **User:** "A person who uses or operates something" \(in this context, a person who uses MoodCloud)
 
-**Username:** "An identification used by a person with access to a computer, network, or online service" [1] \(specifically, a unique textual ID)
+**Username:** "An identification used by a person with access to a computer, network, or online service"[<sup>1</sup>][1] \(specifically, a unique textual ID)
 
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
