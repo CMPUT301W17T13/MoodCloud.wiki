@@ -1,6 +1,6 @@
 # Similar Products
 
-* Look for:
+* To do: Look for:
 
     - Products that show nearby users (and possibly some information about them)
         - I think there's some kind of dating app like this, but I can't remember what it's called
