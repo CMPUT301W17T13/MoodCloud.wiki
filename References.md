@@ -1,1 +1,12 @@
-Will put references/links here
+# Similar Products
+
+* [Twitter](https://twitter.com/?lang=en)
+    - Has nothing to do with mood tracking, but...
+    - Has following
+    - Has posts (textual instead of representing moods)
+* Oldschool chat software that had the "current status" thing where you could type a short status
+* Pen and paper (including journals)
+    - Sounds silly, but that's how most people track moods, and our app is useless if it can't do anything more than a journal (and we don't want our app to be useless)
+        - Obviously, we're going to have at least two things journals don't have (the cloud for syncing and a mood tracker that fits in your pocket)
+    - We should think about why this app is a good supplementary resource to a journal (if not a replacement)
+    - We should think about why this app does not do things you can do with a journal
