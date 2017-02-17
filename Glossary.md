@@ -17,5 +17,5 @@
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
 [1]: https://en.oxforddictionaries.com/definition/mood "English Oxford Dictionary: Mood"
-[2] https://en.oxforddictionaries.com/definition/trigger "English Oxford Dictionary: Trigger"
-[3] https://en.oxforddictionaries.com/definition/username "English Oxford Dictionary: Trigger"
+[2]: https://en.oxforddictionaries.com/definition/trigger "English Oxford Dictionary: Trigger"
+[3]: https://en.oxforddictionaries.com/definition/username "English Oxford Dictionary: Trigger"
