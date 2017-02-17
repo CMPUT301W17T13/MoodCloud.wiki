@@ -1,6 +1,7 @@
-# Deadline 1 (Monday, 13 March 2017): Half-Way Prototype
+# Deadline 1: Half-Way Prototype
 
-**Working prototype with about half the requirements**
+* Monday, 13 March 2017
+* Working prototype with about half the requirements
 
 [[01.01.01|Use-Cases#01-01-01]]<br>
 [[01.02.01|Use-Cases#01-02-01]]<br>
@@ -16,7 +17,9 @@ Note: I'm thinking we should at least figure out how to send follow requests ear
 [[06.02.01|Use-Cases#06-02-01]]<br>
 [[06.03.01|Use-Cases#06-03-01]]<br>
 
-# Deadline 2 (Monday, 3 April 2017): Final Prototype
+# Deadline 2: Final Prototype
+
+* Monday, 3 April 2017
 
 Note: I'm pushing all filter stuff here (among other things)<br>
 [[01.03.01|Use-Cases#01-03-01]]<br>
