@@ -4,6 +4,8 @@
 
 **Mood Event:** A combination of a mood, its date and time of occurrence, and its trigger
 
+**Mood Map:** A map that displays mood events and usernames based on the following list a user has
+
 **Trigger:** "An event that is the cause of a particular action, process, or situation"[<sup>2</sup>][2] \(in this context, the "situation" is a mood)
 
 **User:** "A person who uses or operates something"[<sup>3</sup>][3] \(in this context, a person who uses MoodCloud)
@@ -11,8 +13,6 @@
 **Username:** "An identification used by a person with access to a computer, network, or online service"[<sup>4</sup>][4] \(specifically, a unique textual ID)
 
 **User Profile/Profile:** "A collection of information or data about the habits, preferences, etc., of a user"[<sup>5</sup>][5] (of MoodCloud)
-
-**Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
 [1]: https://en.oxforddictionaries.com/definition/mood "English Oxford Dictionary: Mood"
 [2]: https://en.oxforddictionaries.com/definition/trigger "English Oxford Dictionary: Trigger"
