@@ -6,11 +6,11 @@
 * To do: weekly schedule
 * Note: I'm thinking we should at least figure out how to send follow requests ([[05.01.01|Use-Cases#05-01-01]]) earlier even if no other follower functionality is implemented until later
 
-## Week 1
+## Week 1 (Deadline 1)
 
-## Week 2
+## Week 2 (Deadline 1)
 
-## Week 3
+## Week 3 (Deadline 1)
 
 ## Unassigned
 
