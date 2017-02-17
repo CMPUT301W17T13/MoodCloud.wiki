@@ -23,10 +23,11 @@
 
 **Monday, 3 April 2017**
 
+* To do: weekly schedule
 * Note: I'm pushing all filter stuff here (among other things)
 
 - [ ] [[01.03.01|Use-Cases#01-03-01]]
-- [ ] [[02.02.01|Use-Cases#02-02-01]] and [[02.03.01|Use-Cases#02-03-01]]
+- [ ] [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]]
 - [ ] [[02.04.01|Use-Cases#02-04-01]]
 - [ ] [[04.02.01|Use-Cases#04-02-01]]
 - [ ] [[04.03.01|Use-Cases#04-03-01]]
