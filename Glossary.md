@@ -10,7 +10,7 @@
 
 **Trigger:** "An event that is the cause of a particular action, process, or situation" [1] \(in this context, the "situation" is a mood)
 
-**User:** An individual that has a profile for MoodCloud
+**User:** "A person who uses or operates something" \(in this context, a person who uses MoodCloud)
 
 **Username:** "An identification used by a person with access to a computer, network, or online service" [1] \(specifically, a unique textual ID)
 
