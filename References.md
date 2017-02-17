@@ -5,7 +5,7 @@
     - Has following
     - Has posts (textual instead of representing moods)
 * Oldschool chat software that had the "current status" thing where you could type a short status
-    - The ability to see user's latest moods when scrolling through a list is similar to this
+    - The ability to see the latest moods of various users when scrolling through a list is similar to this
 * Pen and paper (including journals)
     - Sounds silly, but that's how most people track moods, and our app is useless if it can't do anything more than a journal (and we don't want our app to be useless)
         - Obviously, we're going to have at least two things journals don't have (the cloud for syncing and a mood tracker that fits in your pocket)
