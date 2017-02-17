@@ -18,7 +18,7 @@
 
 * Pen and paper (including journals)
 
-    - Sounds silly, but that's how most people track moods, and our app is useless if it can't do anything more than a journal (and we don't want our app to be useless)
+    - Sounds silly, but that's probably how most people track moods, and our app is useless if it can't do anything more than a journal (and we don't want our app to be useless)
         - Obviously, we're going to have at least two things journals don't have (the cloud for syncing and a mood tracker that fits in your pocket)
     - We should think about why this app is a good supplementary resource to a journal (if not a replacement)
     - We should think about why this app does not do things you can do with a journal
