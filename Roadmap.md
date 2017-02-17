@@ -8,6 +8,7 @@
 
 - [ ] [[01.01.01|Use-Cases#01-01-01]]**AddMoodEvent**
 - [ ] [[01.02.01|Use-Cases#01-02-01]]**EmotionalStates**
+
 - [ ] [[01.04.01|Use-Cases#01-04-01]]**ViewMoodEvent**
 - [ ] [[01.05.01|Use-Cases#01-05-01]]**EditMood**
 - [ ] [[01.06.01|Use-Cases#01-06-01]]**DeleteMoodEvent**
