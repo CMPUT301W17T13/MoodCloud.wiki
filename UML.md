@@ -1,6 +1,8 @@
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/doc/UML.png)
 
 Suggested revisions (Omar):
+* Add Profile.account
+    - so we can easily uniquely identify Profiles
 * Change Profile.followRequests from ArrayList\<Profile\> to ArrayList\<FollowRequest\> or remove FollowRequest class
 * Add Post.triggerImage (which stores the location of the image in the file system)
     - in requirements (eClass: 02.02.01)
@@ -8,7 +10,7 @@ Suggested revisions (Omar):
     - in requirements (eClass: 04.03.01)
 * Add to PostFilter (eClass: 06.04.01):
     - location
-    - distance
+    - maxDistance
 
 Suggested methods (besides simple getters/setters) (Omar):
 * PostFilter:
@@ -21,6 +23,9 @@ Suggested methods (besides simple getters/setters) (Omar):
     - removeFollowRequest(index:int)
     - getFollower(index:int):Profile
     - getFollowRequest(index:int):FollowRequest
+    - followerCount
+    - followRequestCount
+    - postCount
 
 To do:
 * Figure out how and where data will be stored locally
