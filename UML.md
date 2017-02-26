@@ -5,6 +5,9 @@ Suggested revisions (Omar):
     - in requirements (eClass: 02.02.01)
 * Add PostFilter.emotionalState (or PostFilter.mood)
     - in requirements (eClass: 04.03.01)
+* Add to PostFilter (eClass: 06.04.01):
+    - location
+    - distance
 
 Suggested methods (besides simple getters/setters) (Omar):
 * PostFilter:
