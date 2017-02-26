@@ -1,7 +1,7 @@
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/doc/UML.png)
 
 Suggested revisions (Omar):
-* Change Profile.followRequests from ArrayList<Profile> to ArrayList<FollowRequest> or remove FollowRequest class
+* Change Profile.followRequests from ArrayList\<Profile\> to ArrayList\<FollowRequest\> or remove FollowRequest class
 * Add Post.triggerImage (which stores the location of the image in the file system)
     - in requirements (eClass: 02.02.01)
 * Add PostFilter.emotionalState (or PostFilter.mood)
