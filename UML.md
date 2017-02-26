@@ -8,8 +8,8 @@ Suggested revisions (Omar):
 * Maybe rename Account.name to Account.username for clarity and to distinguish from Profile.name
 
 Suggested methods (besides simple getters/setters) (Omar):
-* + Profile.addPost(Post)
-* + Profile.getPost(index)
+* + Profile.addPost(post:Post)
+* + Profile.getPost(index:int)
 
 How we might save images:
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
