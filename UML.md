@@ -4,6 +4,8 @@ Suggested revisions (Omar):
 * Add Post.triggerImage (which stores the location of the image in the file system)
 
 Suggested methods (besides simple getters/setters) (Omar):
+* PostFilter:
+    - getFilteredPosts():ArrayList<Post>
 * Profile:
     - addFollower(follower:Profile)
     - addFollowRequest(followRequest:FollowRequest)
