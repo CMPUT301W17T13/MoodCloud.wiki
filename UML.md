@@ -28,6 +28,9 @@ To do:
     - Class to get/send data?
 * Figure out how we will get data from the cloud
 * Figure out how we will move data to the cloud
+* Figure out how we will send data between activities
+    - Make some classes implement [Parcelable](https://developer.android.com/reference/android/os/Parcelable.html)?
+    - Just send usernames (strings) and indexes (integers)?
 * Figure out exactly what we need when storing location
     - Just latitude and longitude?
     - Altitude?
