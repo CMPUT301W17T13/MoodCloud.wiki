@@ -2,6 +2,9 @@
 
 Suggested revisions (Omar):
 * Add Post.triggerImage (which stores the location of the image in the file system)
+    - in requirements (eClass: 02.02.01)
+* Add PostFilter.emotionalState (or PostFilter.mood)
+    - in requirements (eClass: 04.03.01)
 
 Suggested methods (besides simple getters/setters) (Omar):
 * PostFilter:
