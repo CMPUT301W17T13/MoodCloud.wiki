@@ -23,7 +23,9 @@ Suggested methods (besides simple getters/setters) (Omar):
 
 To do:
 * Figure out how and where data will be stored locally
+    - Class to save/load data?
 * Figure out how and where data will be stored on the cloud
+    - Class to get/send data?
 * Figure out how we will get data from the cloud
 * Figure out how we will move data to the cloud
 * Figure out exactly what we need when storing location
