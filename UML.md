@@ -13,5 +13,8 @@ Suggested methods (besides simple getters/setters) (Omar):
 * + Profile.getPost(index:int):Post
 * + Profile.removePost(index:int)
 
+Suggested classes (Omar):
+* PostFilter (for finding posts given filters and/or keywords)
+
 How we might save images:
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
