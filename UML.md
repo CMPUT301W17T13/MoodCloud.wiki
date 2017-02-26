@@ -4,7 +4,11 @@ Suggested revisions (Omar):
 * Add Post.triggerImage (which stores the location of the image in the file system)
 
 To do:
-* Figure out how we are going to store location
+* Figure out exactly what we need when storing location
+    - Just latitude and longitude?
+    - Altitude?
+    - Store whole [Location](https://developer.android.com/reference/android/location/Location.html) object?
+        - But our data is supposed to be as platform-independent as possible
 
 How we might save images:
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
