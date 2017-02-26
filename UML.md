@@ -22,6 +22,10 @@ Suggested methods (besides simple getters/setters) (Omar):
     - getFollowRequest(index:int):FollowRequest
 
 To do:
+* Figure out how and where data will be stored locally
+* Figure out how and where data will be stored on the cloud
+* Figure out how we will get data from the cloud
+* Figure out how we will move data to the cloud
 * Figure out exactly what we need when storing location
     - Just latitude and longitude?
     - Altitude?
