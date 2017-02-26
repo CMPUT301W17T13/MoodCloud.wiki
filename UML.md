@@ -18,6 +18,7 @@ Suggested methods (besides simple getters/setters) (Omar):
     - addFollower(follower:Profile)
     - addFollowRequest(followRequest:FollowRequest)
     - acceptFollowRequest(index:int)
+    - acceptFollowRequest(profile:Profile)
     - removeFollower(index:int)
     - removeFollowRequest(index:int)
     - getFollower(index:int):Profile
