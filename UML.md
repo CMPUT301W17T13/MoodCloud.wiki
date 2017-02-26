@@ -7,5 +7,8 @@ Suggested revisions (Omar):
 * Add Profile.followers
 * Maybe rename Account.name to Account.username for clarity and to distinguish from Profile.name
 
+Suggested methods (besides getters/setters) (Omar):
+* + Profile.addPost(Post)
+
 How we might save images:
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
