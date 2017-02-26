@@ -9,7 +9,7 @@ Suggested revisions (Omar):
 
 Suggested methods (besides simple getters/setters) (Omar):
 * + Profile.addPost(post:Post)
-* + Profile.getPost(index:int)
+* + Profile.getPost(index:int):Post
 
 How we might save images:
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
