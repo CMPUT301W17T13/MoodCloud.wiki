@@ -14,6 +14,7 @@ Suggested methods (besides simple getters/setters) (Omar):
 * PostFilter:
     - getFilteredPosts():ArrayList\<Post\>
 * Profile:
+    - hasPost(post:Post)
     - addFollower(follower:Profile)
     - addFollowRequest(followRequest:FollowRequest)
     - acceptFollowRequest(index:int)
