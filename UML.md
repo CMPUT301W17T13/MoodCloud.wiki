@@ -3,6 +3,16 @@
 Suggested revisions (Omar):
 * Add Post.triggerImage (which stores the location of the image in the file system)
 
+Suggested methods (besides simple getters/setters) (Omar):
+* Profile:
+    - addFollower(follower:Profile)
+    - addFollowRequest(followRequest:FollowRequest)
+    - acceptFollowRequest(index:int)
+    - removeFollower(index:int)
+    - removeFollowRequest(index:int)
+    - getFollower(index:int):Profile
+    - getFollowRequest(index:int):FollowRequest
+
 To do:
 * Figure out exactly what we need when storing location
     - Just latitude and longitude?
