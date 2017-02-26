@@ -5,7 +5,7 @@ Suggested revisions (Omar):
 
 Suggested methods (besides simple getters/setters) (Omar):
 * PostFilter:
-    - getFilteredPosts():ArrayList<Post>
+    - getFilteredPosts():ArrayList\<Post\>
 * Profile:
     - addFollower(follower:Profile)
     - addFollowRequest(followRequest:FollowRequest)
