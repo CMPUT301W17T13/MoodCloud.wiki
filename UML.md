@@ -26,6 +26,9 @@ Suggested methods (besides simple getters/setters) (Omar):
     - followerCount
     - followRequestCount
     - postCount
+    - removeFollower(profile:Profile)
+    - removeFollowRequest(profile:Profile)
+    - acceptFollowRequest(profile:Profile)
 
 To do:
 * Figure out how and where data will be stored locally
