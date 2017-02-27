@@ -2,27 +2,27 @@
 
 **Use Case Name**: AddMoodEvent 
 
-Goal: Add mood event to user's mood history
+**Goal**: Add mood event to user's mood history
 
-Trigger: User chooses the add emotional state option
+**Trigger**: User chooses the add emotional state option
 
-Postcondition: On success, a new emotional state is added to the user's mood history 
+**Postcondition**: On success, a new emotional state is added to the user's mood history 
 
-Basic Flow:
-- user enters in emotional state
-- user may enter in a trigger
-- user may enter in a social situation
-- user chooses to save the mood event and the system adds the mood event to the mood history 
+**Basic Flow**:
+- User enters in emotional state
+- User may enter in a trigger
+- User may enter in a social situation
+- User chooses to save the mood event and the system adds the mood event to the mood history 
 
-Alternative Flow:
+**Alternative Flow**:
 - the user may also choose to cancel
 - the system does not save the mood event and goes back to the previous view
 
-<a name="01-02-01" />**01.02.01**
+## <a name="01-02-01" />01.02.01 #
 
-Use Case Name: EmotionalStates
+**Use Case Name**: EmotionalStates
 
-Qualities: Emotional States (at least)
+**Qualities**: Emotional States (at least)
 - anger = red
 - confusion
 - disgust = green
@@ -32,218 +32,218 @@ Qualities: Emotional States (at least)
 - shame
 - surprise
 
-<a name="01-03-01" />**01.03.01**
+## <a name="01-03-01" />01.03.01 #
 
-Use Case Name: EmotionalDepiction
+**Use Case Name**: EmotionalDepiction
 
-Qualities: In all views, emotional states can be distinguished by consistent emoticons and colours
+**Qualities**: In all views, emotional states can be distinguished by consistent emoticons and colours
 
-<a name="01-04-01" />**01.04.01**
+## <a name="01-04-01" />01.04.01 #
 
-Use Case Name: ViewMoodEvent
+**Use Case Name**: ViewMoodEvent
 
-Goal: view a given mood event and all its available details
+**Goal**: View a given mood event and all its available details
 
-Trigger: user selects a mood event from the mood collection
+**Trigger**: User selects a mood event from the mood collection
 
-Postcondition: on success, the details of a mood event are displayed
+**Postcondition**: On success, the details of a mood event are displayed
 
-Basic Flow:
-- user selects a mood event
-- the system displays the mood event and its details (emotional state, optional trigger, optional social situation)
+**Basic Flow**:
+- User selects a mood event
+- The system displays the mood event and its details (emotional state, optional trigger, optional social situation)
 
-<a name="01-05-01" />**01.05.01**
+## <a name="01-05-01" />01.05.01 #
 
-Use Case Name: EditMood
+**Use Case Name**: EditMood
 
-Goal: User edits the details of one of their mood events
+**Goal**: User edits the details of one of their mood events
 
-Trigger: User selects the edit option when viewing a mood event (which is theirs)
+**Trigger**: User selects the edit option when viewing a mood event (which is theirs)
 
-Precondition: The user must be the owner of the mood event
+**Precondition**: The user must be the owner of the mood event
 
-Postcondition: On success, the mood event is changed to contain the new information
+**Postcondition**: On success, the mood event is changed to contain the new information
 
-Basic Flow:
+**Basic Flow**:
 - The system shows the current values of the mood event attributes
 - The user may change any of the attributes
 - The system updates the mood event attributes when the user selects save
 - The system goes back to the mood event detail view
 
-Alternative Flow:
+**Alternative Flow**:
 - The user may also choose to cancel 
 - The system does not update the mood event
 - The system goes back to the mood event detail view
 
-<a name="01-06-01" />**01.06.01**
+##<a name="01-06-01" />01.06.01 #
 
-Use Case Name: DeleteMoodEvent
+**Use Case Name**: DeleteMoodEvent
 
-Goal: User deletes a mood event of theirs from their mood history
+**Goal**: User deletes a mood event of theirs from their mood history
 
-Triggers: User selects the delete event option when in the detailed mood event view
+**Triggers**: User selects the delete event option when in the detailed mood event view
 
-Precondition: The mood event is owned by the user
+**Precondition**: The mood event is owned by the user
 
-Postcondition: On success, the mood event is removed from the user's mood history
+**Postcondition**: On success, the mood event is removed from the user's mood history
 
-Basic Flow:
+**Basic Flow**:
 - On the detailed mood event view, the user selects the delete option
 - The system removes the mood event from the user mood history
 
-<a name="02-01-01" />**02.01.01**
+## <a name="02-01-01" />02.01.01#
 
-Use Case Name: MoodEventExplanation
+**Use Case Name**: MoodEventExplanation
 
-Goals: User expresses the reason why for a mood event with a brief explanation
+**Goals**: User expresses the reason why for a mood event with a brief explanation
 
-Trigger: The user selects this edit text field when creating or editing a mood 
+**Trigger**: The user selects this edit text field when creating or editing a mood 
 
-Precondition: User is creating or editing a mood event and that mood event is owned by them
+**Precondition**: User is creating or editing a mood event and that mood event is owned by them
 
-Postcondition: The explanation is added to that mood event
+**Postcondition**: The explanation is added to that mood event
 
-Basic Flow:
+**Basic Flow**:
 - User selects the edit text explanation field
 - User writes their explanation
 - System checks if the explanation is appropriate (no more than 20 characters or 3 words)
 - System updates the mood event with the explanation
 
-Constraints:
+**Constraints**:
 - Text must be no more than 20 characters or 3 words
 
-Exceptions:
+**Exceptions**:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
-<a name="02-02-01" />**02.02.01** and <a name="02-03-01" />**02.03.01**
+##<a name="02-02-01" />02.02.01# and ##<a name="02-03-01" />02.03.01#
 
-Use Case Name: MoodEventPhotograph
+**Use Case Name**: MoodEventPhotograph
 
-Goal: User expresses the reason why for a mood event using a photograph
+**Goal**: User expresses the reason why for a mood event using a photograph
 
-Trigger: User selects to add photo when creating or editing a mood event
+**Trigger**: User selects to add photo when creating or editing a mood event
 
-Precondition: User is creating or editing a mood event that is owned by them
+**Precondition**: User is creating or editing a mood event that is owned by them
 
-Postcondition: A photograph is added to the details of that mood event
+**Postcondition**: A photograph is added to the details of that mood event
 
-Basic Flow:
+**Basic Flow**:
 - User selects to add a photograph
 - System checks if the mood event already has a photograph
 - If the mood event doesn't have a photograph, the system prompts the user to upload a photo
 - The system updates the mood event to include the selected photograph
 
-Alternative Flow:
+**Alternative Flow**:
 - If the mood event already has a photograph, the system asks the user if they would like to change the photo
 - If the user selects to keep the photo, the system does not update the mood event photo attribute
 - If the user selects to change the photo, the old photo is discarded 
 - The system prompts the user to upload a photo
 - The system updates the mood event to include the new photograph
 
-Constraints:
-- the storage for each image is to be under 65536 bytes
+**Constraints**:
+- The storage for each image is to be under 65536 bytes
 
-Exceptions:
-- if the storage for the selected image is over 65536 bytes then
-- the system discards the image and asks the user to select a smaller sized image
-- (or the system could automatically change the size of the image if a large image is selected)
+**Exceptions**:
+- If the storage for the selected image is over 65536 bytes then
+- The system discards the image and asks the user to select a smaller sized image
+- (Or the system could automatically change the size of the image if a large image is selected)
 
-<a name="02-04-01" />**02.04.01**
+##<a name="02-04-01" />02.04.01#
 
-Use Case Name: MoodEventSocialSituation
+**Use Case Name**: MoodEventSocialSituation
 
-Goal: User specifies the social situation for one of their mood events
+**Goal**: User specifies the social situation for one of their mood events
 
-Trigger: The user is creating or editing a mood event
+**Trigger**: The user is creating or editing a mood event
 
-Postcondition: The mood event is updated with a social situation
+**Postcondition**: The mood event is updated with a social situation
 
-Constraints: A user may select one of the given social situations
+**Constraints**: A user may select one of the given social situations
 - alone
 - with one other person
 - with two to several people
 - with a crowd
 
-Basic Flow:
+**Basic Flow**:
 - The system provides the above mentioned options
 - The user selects one of the options
 - The system saves the selected option to the mood event
 
-Alternative Flow:
+**Alternative Flow**:
 - The user may select to not have a social situation
 - The system removes the original social situation (if one existed previously)
 - Or the system does not add a social situation (if none existed previously)
 
-<a name="03-01-01" />**03.01.01**
+##<a name="03-01-01" />03.01.01#
 
-Use Case Name: CreateProfileUsername
+**Use Case Name**: CreateProfileUsername
 
-Goal: user creates a profile with a unique username identifier
+**Goal**: User creates a profile with a unique username identifier
 
-Trigger: User chooses the submit option from the profile creation page
+**Trigger**: User chooses the submit option from the profile creation page
 
-Precondition: User has a unique username chosen
+**Precondition**: User has a unique username chosen
 
-Postcondition: Profile is created
+**Postcondition**: Profile is created
 
-Basic Flow:
+**Basic Flow**:
 - User navigates to profile creation/login 
 - System prompts username input
 - User submits username
 - System creates profile
 
-Exception: If the submitted username is not available
+**Exception**: If the submitted username is not available
            1. Display massage alerting the user that the chosen username is taken
            
-<a name="04-01-01" />**04.01.01**
+##<a name="04-01-01" />04.01.01#
 
-Use Case Name: ShowMoodHistory
+**Use Case Name**: ShowMoodHistory
 
-Goal: Display user's posted mood events, ordered from most recent to least recent
+**Goal**: Display user's posted mood events, ordered from most recent to least recent
 
-Trigger: User navigates to home page ("news feed" page)
+**Trigger**: User navigates to home page ("news feed" page)
 
-Precondition: user has an account
+**Precondition**: User has an account
 
-Postcondition: posted mood events displayed in correct sorted order
+**Postcondition**: Posted mood events displayed in correct sorted order
 
-Exception: User has no posted mood events to display
+**Exception**: User has no posted mood events to display
            1. Empty list is displayed in home page
            
-<a name="04-02-01" />**04.02.01**
+##<a name="04-02-01" />04.02.01#
 
-Use Case Name: FilterHistoryByWeek
+**Use Case Name**: FilterHistoryByWeek
 
-Goal: Mood event history list filtered to show only events from the most recent week
+**Goal**: Mood event history list filtered to show only events from the most recent week
 
-Trigger: User selects the filter option for most recent week on posted mood event list
+**Trigger**: User selects the filter option for most recent week on posted mood event list
 
-Precondition: user has an account
+**Precondition**: User has an account
 
-Postcondition: User's posted mood events from the most recent week are displayed on the user's mood event list
+**Postcondition**: User's posted mood events from the most recent week are displayed on the user's mood event list
 
-Basic Flow:
+**Basic Flow**:
 - User selects the filter mood events option from the mood event history page
 - Prompted to select filter type/scope
 - User selects recent week option
 - System updates list of displayed mood events
 
-Exception: User has no posted mood events from the most recent week to display
+**Exception**: User has no posted mood events from the most recent week to display
            1. Empty list is displayed in home page
            
-<a name="04-03-01" />**04.03.01**
+##<a name="04-03-01" />04.03.01
 
-Use Case Name: FilterHistoryByMood
+**Use Case Name**: FilterHistoryByMood
 
-Goal: Mood event history list filtered to show only events with a certain emotional state
+**Goal**: Mood event history list filtered to show only events with a certain emotional state
 
-Trigger: User selects the filter option for specific emotional state on posted mood event list
+**Trigger**: User selects the filter option for specific emotional state on posted mood event list
 
-Precondition: user has an account, user has a chosen emotional state by which to filter
+**Precondition**: User has an account, user has a chosen emotional state by which to filter
 
-Postcondition: User's posted mood events with the specified associated emotional state are displayed on the user's mood event list
+**Postcondition**: User's posted mood events with the specified associated emotional state are displayed on the user's mood event list
 
-Basic Flow:
+**Basic Flow**:
 - User selects the filter mood events option from the mood event history page
 - Prompted to select filter type/scope
 - User selects specific emotional state option
@@ -251,24 +251,24 @@ Basic Flow:
 - User selects state
 - System updates list of displayed mood events
 
-Constraints: user may select one of the emotional states from 1.02.01
+**Constraints**: User may select one of the emotional states from 1.02.01
 
-Exception: User has no posted mood events associated with the specified emotional state
+**Exception**: User has no posted mood events associated with the specified emotional state
            1. Empty list is displayed in the home page
            
-<a name="04-04-01" />**04.04.01**
+##<a name="04-04-01" />04.04.01#
 
-Use Case Name: FilterHistoryByReasonWord
+**Use Case Name**: FilterHistoryByReasonWord
 
-Goal: Mood event history list filtered to show only events containing a specified word in the reason why text
+**Goal**: Mood event history list filtered to show only events containing a specified word in the reason why text
 
-Trigger: User selects the filter option for reason why text word
+**Trigger**: User selects the filter option for reason why text word
 
-Precondition: user has an account, user has a chosen reason why text word by which to filter
+**Precondition**: User has an account, user has a chosen reason why text word by which to filter
 
-Postcondition: User's posted mood events with reason why text containing the specified word are displayed on the user's mood event list
+**Postcondition**: User's posted mood events with reason why text containing the specified word are displayed on the user's mood event list
 
-Basic Flow:
+**Basic Flow**:
 - User selects the filter mood events option from the mood event history page
 - Prompted to select filter type/scope
 - User selects reason why text word option
@@ -276,24 +276,24 @@ Basic Flow:
 - User enters word
 - System updates list of displayed mood events
 
-Constraints: search term can be no more than 15 characters or one word
+**Constraints**: Search term can be no more than 15 characters or one word
 
-Exception: User has no posted mood events with reason why text containing the specified word
+**Exception**: User has no posted mood events with reason why text containing the specified word
            1. Empty list is displayed
            
-<a name="05-01-01" />**05.01.01**
+##<a name="05-01-01" />05.01.01#
 
-Use Case Name: SendFollowRequest
+**Use Case Name**: SendFollowRequest
 
-Goal: request to follow mood event updates sent from one user to another
+**Goal**: Request to follow mood event updates sent from one user to another
 
-Trigger: user selects "request to follow" option on another user's account
+**Trigger**: User selects "request to follow" option on another user's account
 
-Precondition: user knows username of user to follow (or can find username through search)
+**Precondition**: User knows username of user to follow (or can find username through search)
 
-Postcondition: follow request sent from one user to another
+**Postcondition**: Follow request sent from one user to another
 
-Basic Flow:
+**Basic Flow**:
 - User selects the search option
 - Prompted to enter username or keyword to use to search users
 - User enters username or keyword
@@ -301,41 +301,41 @@ Basic Flow:
 - User selects "request follow" option on desired item
 - System sends follow request, "request sent" notification displayed
 
-<a name="05-02-01" />**05.02.01**
+##<a name="05-02-01" />05.02.01#
 
-Use Case Name: ConfirmFollowRequest
+**Use Case Name**: ConfirmFollowRequest
 
-Goal: user confirms request from another user to follow their recent mood event updates 
+**Goal**: User confirms request from another user to follow their recent mood event updates 
 
-Trigger: user selects confirm option beside selected follow request
+**Trigger**: User selects confirm option beside selected follow request
 
-Precondition: another user has sent a request to follow the user's recent mood event updates
+**Precondition**: Another user has sent a request to follow the user's recent mood event updates
 
-Postcondition: requesting user is allowed to follow user's recent mood event updates
+**Postcondition**: Requesting user is allowed to follow user's recent mood event updates
 
-Basic Flow:
+**Basic Flow**:
 - User navigates to "follow requests" 
 - System displays active follow requests with usernames of requesters and confirm or deny options
 - User selects confirm option
 - Request is removed from list of active follow requests, updates are now available to following user
 
-Alternate Flow:
+**Alternate Flow**:
 - User selects deny option
 - Request is removed from list of active follow requests, updates are not made available to following user
 
-<a name="05-03-01" />**05.03.01**
+##<a name="05-03-01" />05.03.01#
 
-Use Case Name: ShowFollowingUpdates
+**Use Case Name**: ShowFollowingUpdates
 
-Goal: Display all mood events posted by followed users in order from most recent to least recent
+**Goal**: Display all mood events posted by followed users in order from most recent to least recent
 
-Trigger: User navigates to "followed user updates" 
+**Trigger**: User navigates to "followed user updates" 
 
-Precondition: user has an account
+**Precondition**: User has an account
 
-Postcondition: updates from followed users are displayed in correct order
+**Postcondition**: Updates from followed users are displayed in correct order
 
-Exception: user has not followed any other users
+**Exception**: User has not followed any other users
            1. Empty list is displayed
 
 <a name="05-04-01" />**05.04.01**
