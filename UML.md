@@ -23,11 +23,14 @@ To do:
     - Store whole [Location](https://developer.android.com/reference/android/location/Location.html) object?
         - But our data is supposed to be as platform-independent as possible
 
-How we might save images:
+How we might save images:<br>
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
 
-Distance calculator:
+Distance calculator:<br>
 http://www.nhc.noaa.gov/gccalc.shtml
 
-How we might use map:
+How we might use map:<br>
 https://developers.google.com/maps/documentation/android-api/start
+
+How we might do tabs (see not in UI page):<br>
+http://www.mkyong.com/android/android-tablayout-example/
