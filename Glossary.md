@@ -6,7 +6,7 @@
 
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
 
-**Post:** The representation of a mood event in MoodCloud
+**Post:** "A piece of writing, image, or other item of content published online" (in this context, it is a mood event that is published on MoodCloud)
 
 **Trigger:** "An event that is the cause of a particular action, process, or situation"[<sup>2</sup>][2] \(in this context, the "situation" is a mood)
 
