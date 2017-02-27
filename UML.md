@@ -1,8 +1,5 @@
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/doc/UML.png)
 
-Suggested revisions (Omar):
-* Change Profile.followRequests from ArrayList\<Profile\> to ArrayList\<FollowRequest\> or remove FollowRequest class [added 2017-02-27]
-
 To do:
 * Use the new SimpleLocation class in place of double arrays
 * Make enumerations to replace mood strings and social context strings
