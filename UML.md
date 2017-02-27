@@ -2,6 +2,12 @@
 
 To do:
 * Use the new SimpleLocation class in place of double arrays
+    - Reasons for using SimpleLocation instead of [Location](https://developer.android.com/reference/android/location/Location.html) when storing data:
+        - Simple data structure and easily portable (to non-Android platforms)
+            - Data stored online (and even locally) probably shouldn't rely on complex platform-specific data types
+        - Need to store a lot of locations, and SimpleLocation is small (takes up little memory)
+        - Location is typically expected to have a timestamp, and we are breaking that expectation by not including a date/time
+        - We still leverage methods from Location in LocationTools (we are not needlessly rewriting methods)
 * Make enumerations to replace mood strings and social context strings
 * Figure out how and where data will be stored locally
     - gson?
