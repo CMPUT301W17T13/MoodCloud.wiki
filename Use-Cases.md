@@ -193,7 +193,7 @@
 - System creates profile
 
 **Exception**: If the submitted username is not available
-           1. Display massage alerting the user that the chosen username is taken
+- Display massage alerting the user that the chosen username is taken
            
 ##<a name="04-01-01" />04.01.01#
 
@@ -208,7 +208,7 @@
 **Postcondition**: Posted mood events displayed in correct sorted order
 
 **Exception**: User has no posted mood events to display
-           1. Empty list is displayed in home page
+- Empty list is displayed in home page
            
 ##<a name="04-02-01" />04.02.01#
 
@@ -229,7 +229,7 @@
 - System updates list of displayed mood events
 
 **Exception**: User has no posted mood events from the most recent week to display
-           1. Empty list is displayed in home page
+- Empty list is displayed in home page
            
 ##<a name="04-03-01" />04.03.01#
 
@@ -254,7 +254,7 @@
 **Constraints**: User may select one of the emotional states from 1.02.01
 
 **Exception**: User has no posted mood events associated with the specified emotional state
-           1. Empty list is displayed in the home page
+- Empty list is displayed in the home page
            
 ##<a name="04-04-01" />04.04.01#
 
@@ -279,7 +279,7 @@
 **Constraints**: Search term can be no more than 15 characters or one word
 
 **Exception**: User has no posted mood events with reason why text containing the specified word
-           1. Empty list is displayed
+- Empty list is displayed
            
 ##<a name="05-01-01" />05.01.01#
 
@@ -336,7 +336,7 @@
 **Postcondition**: Updates from followed users are displayed in correct order
 
 **Exception**: User has not followed any other users
-           1. Empty list is displayed
+- Empty list is displayed
 
 ##<a name="05-04-01" />05.04.01#
 
@@ -351,8 +351,8 @@
 **Postcondition**: On success, other users' mood event in the recent week will be displayed in the following list 
 
 **Exception**: If user's following list is empty or no mood event posted in the recent week 
-           1. Show a message that tells the user no result is found 
-           2. Return to the original following list  
+- Show a message that tells the user no result is found 
+- Return to the original following list  
 
 ##<a name="05-05-01" />05.05.01#
 
@@ -363,7 +363,7 @@
 **Trigger**: User selects the choose emotion option in the filter option when viewing his following list
 
 **Precondition**: User has a non-empty following list, and the the mood contains the emotion user wants is in the list
-              User also knows the types of emotions      
+- User also knows the types of emotions      
 
 **Postcondition**: On success, other user's mood event with this particular emotion will be displayed
 
@@ -372,8 +372,8 @@
 - User type the emotion he wants and press enter
 
 **Exception**: If user's following list is empty or no mood event posted has the emotion user wants 
-           1. Show a message that tells the user no result is found 
-           2. Return to the original following list
+- Show a message that tells the user no result is found 
+- Return to the original following list
 
 ##<a name="05-06-01" />05.06.01#
 
@@ -388,8 +388,8 @@
 **Postcondition**: On success, other user's mood with word explanation will be displayed
 
 **Exception**: If user's following list is empty or no mood has word explanation 
-           1. Show a message that tells the user no result is found
-           2. Return to the original following list
+- Show a message that tells the user no result is found
+- Return to the original following list
 
 ##<a name="06-01-01" />06.01.01#
 
@@ -414,15 +414,15 @@
 **Postcondition**: On success, a map that contains and display all other users' mood event with their location will show up
 
 **Exception**: If user's following list is empty or no mood has location 
-           1. Show a message that tells the user no result is found
-           2. Return to the original following list
+- Show a message that tells the user no result is found
+- Return to the original following list
 
 ##<a name="06-03-01" />06.03.01#
 
 **Use Case Name**: MoodNameMap
 
 **Goal**: An expansion of the MoodMap use case
-      Now the map also display the names of other users as well as their mood event
+- Now the map also display the names of other users as well as their mood event
 
 **Trigger**: User selects the view map option in the filter option, and select the view name also option
 
@@ -431,15 +431,15 @@
 **Postcondition**: On success, a map that contains and display all other users' mood event with their location and their name will show up
 
 **Exception**: If user's following list is empty or no mood has location 
-           1. Show a message that tells the user no result is found
-           2. Return to the original following list
+- Show a message that tells the user no result is found
+- Return to the original following list
 
 ##<a name="06-04-01" />06.04.01#
 
 **Use Case Name**: MoodMapDistance
 
 **Goal**: An expansion of the MoodMap use case
-      Now the map only displays the most recent mood of other users that have locations within 5km of the user's current location        
+- Now the map only displays the most recent mood of other users that have locations within 5km of the user's current location        
 
 **Trigger**: User selects the view map option in the filter option, and select most recent option and the distance option
 
@@ -448,18 +448,18 @@
 **Postcondition**: On success, a map that contains and display all other users' most recent mood event within 5km of user's current location
 
 **Exception**: If user's following list is empty or no mood has location or no mood within 5km
-           1. Show a message that tells the user no result is found
-           2. Return to the original following list
+- Show a message that tells the user no result is found
+- Return to the original following list
 
 ##<a name="07-01-01" />07.01.01#
 
 **Use Case Name**: EditOffline
 
 **Goal**: An expansion of EditMood and DeleteMoodEvent use cases
-      Now the user can do the edit and delete activities offline and the updates will automatically be uploaded once user is connected
+- Now the user can do the edit and delete activities offline and the updates will automatically be uploaded once user is connected
 
 **Trigger**: User selects the edit option when viewing a mood event (which is theirs)
-         User selects the delete option when viewing a mood event (which is theirs) 
+- User selects the delete option when viewing a mood event (which is theirs) 
 
 **Precondition**: The user must be the owner of the mood event
 
