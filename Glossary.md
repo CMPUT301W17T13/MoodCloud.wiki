@@ -2,9 +2,11 @@
 
 **Mood:** "A temporary state of mind or feeling"[<sup>1</sup>][1] \(or the representation of this in MoodCloud)
 
-**Mood Event:** A combination of a mood, its date and time of occurrence, and its trigger
+**Mood Event:** A combination of a mood, its date and time of occurrence, and its trigger \(or the representation of this in MoodCloud)
 
 **Mood Map:** A map that displays mood events and usernames based on the following list a user has
+
+**Post:** The representation of a mood event in MoodCloud
 
 **Trigger:** "An event that is the cause of a particular action, process, or situation"[<sup>2</sup>][2] \(in this context, the "situation" is a mood)
 
