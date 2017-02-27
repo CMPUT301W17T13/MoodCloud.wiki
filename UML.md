@@ -11,26 +11,6 @@ Suggested revisions (Omar):
     - location
     - maxDistance
 
-Suggested methods (besides simple getters/setters) (Omar):[added 2017-02-27]
-* PostFilter:
-    - getFilteredPosts():ArrayList\<Post\>
-* Profile:
-    - hasPost(post:Post)
-    - addFollower(follower:Profile)
-    - addFollowRequest(followRequest:FollowRequest)
-    - acceptFollowRequest(profile:Profile)
-    - getFollower(index:int):Profile
-    - getFollowRequest(index:int):FollowRequest
-    - followerCount
-    - followRequestCount
-    - postCount
-    - removeFollower(profile:Profile)
-    - removeFollowRequest(profile:Profile)
-    - acceptFollowRequest(profile:Profile)
-    - hasFollower(profile:Profile)
-    - hasFollowRequest(profile:Profile)
-    - removePost(post:Post) (instead of removePost(index:int))
-
 To do:
 * Use the new SimpleLocation class in place of double arrays
 * Make enumerations to replace mood strings and social context strings
