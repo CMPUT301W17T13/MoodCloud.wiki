@@ -5,7 +5,7 @@ Suggested revisions (Omar):
 * Change Profile.followRequests from ArrayList\<Profile\> to ArrayList\<FollowRequest\> or remove FollowRequest class [added 2017-02-27]
 * Add Post.triggerImage (which stores the location of the image in the file system)[added 2017-02-27]
     - in requirements (eClass: 02.02.01)
-* Add PostFilter.emotionalState (or PostFilter.mood)
+* Add PostFilter.emotionalState (or PostFilter.mood)[added 2017-02-27]
     - in requirements (eClass: 04.03.01)
 * Add to PostFilter (eClass: 06.04.01):[added 2017-02-27]
     - location
