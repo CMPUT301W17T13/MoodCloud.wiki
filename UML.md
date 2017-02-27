@@ -32,5 +32,5 @@ http://www.nhc.noaa.gov/gccalc.shtml
 How we might use map:<br>
 https://developers.google.com/maps/documentation/android-api/start
 
-How we might do tabs (see not in UI page):<br>
+How we might do tabs (see note in UI page):<br>
 http://www.mkyong.com/android/android-tablayout-example/
