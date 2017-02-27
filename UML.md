@@ -51,3 +51,6 @@ To do:
 
 How we might save images:
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
+
+Distance calculator:
+http://www.nhc.noaa.gov/gccalc.shtml
