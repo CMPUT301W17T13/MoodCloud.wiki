@@ -54,3 +54,6 @@ https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-
 
 Distance calculator:
 http://www.nhc.noaa.gov/gccalc.shtml
+
+How we might use map:
+https://developers.google.com/maps/documentation/android-api/start
