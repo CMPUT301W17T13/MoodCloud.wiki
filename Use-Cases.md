@@ -15,22 +15,22 @@
 - User chooses to save the mood event and the system adds the mood event to the mood history 
 
 **Alternative Flow**:
-- the user may also choose to cancel
-- the system does not save the mood event and goes back to the previous view
+- The user may also choose to cancel
+- The system does not save the mood event and goes back to the previous view
 
 ## <a name="01-02-01" />01.02.01 #
 
 **Use Case Name**: EmotionalStates
 
 **Qualities**: Emotional States (at least)
-- anger = red
-- confusion
-- disgust = green
-- fear
-- happiness = yellow
-- sadness = blue
-- shame
-- surprise
+- Anger = red
+- Confusion
+- Disgust = green
+- Fear
+- Happiness = yellow
+- Sadness = blue
+- Shame
+- Surprise
 
 ## <a name="01-03-01" />01.03.01 #
 
@@ -159,10 +159,10 @@
 **Postcondition**: The mood event is updated with a social situation
 
 **Constraints**: A user may select one of the given social situations
-- alone
-- with one other person
-- with two to several people
-- with a crowd
+- Alone
+- With one other person
+- With two to several people
+- With a crowd
 
 **Basic Flow**:
 - The system provides the above mentioned options
@@ -368,8 +368,8 @@
 **Postcondition**: On success, other user's mood event with this particular emotion will be displayed
 
 **Basic Flow**:
--User selects the choose motion option in the filter option
--User type the emotion he wants and press enter
+- User selects the choose motion option in the filter option
+- User type the emotion he wants and press enter
 
 **Exception**: If user's following list is empty or no mood event posted has the emotion user wants 
            1. Show a message that tells the user no result is found 
