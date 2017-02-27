@@ -1,8 +1,8 @@
-<a name="01-01-01" />**01.01.01**
+<a name="01-01-01" />#01.01.01#
 
-Use Case Name: AddMoodEvent 
+**Use Case Name**: AddMoodEvent 
 
-Goal: add mood event to user's mood history
+Goal: Add mood event to user's mood history
 
 Trigger: User chooses the add emotional state option
 
