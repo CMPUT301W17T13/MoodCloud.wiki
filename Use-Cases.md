@@ -115,7 +115,7 @@
 **Exceptions**:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
-##<a name="02-02-01" />02.02.01# and ##<a name="02-03-01" />02.03.01#
+##<a name="02-02-01" />02.02.01 and <a name="02-03-01" />02.03.01#
 
 **Use Case Name**: MoodEventPhotograph
 
