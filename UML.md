@@ -2,7 +2,7 @@
 
 Suggested revisions (Omar):
 * Maybe use double for locations for precision [added 2017-02-27]
-* Change Profile.followRequests from ArrayList\<Profile\> to ArrayList\<FollowRequest\> or remove FollowRequest class
+* Change Profile.followRequests from ArrayList\<Profile\> to ArrayList\<FollowRequest\> or remove FollowRequest class [added 2017-02-27]
 * Add Post.triggerImage (which stores the location of the image in the file system)[added 2017-02-27]
     - in requirements (eClass: 02.02.01)
 * Add PostFilter.emotionalState (or PostFilter.mood)
