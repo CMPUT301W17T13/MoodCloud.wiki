@@ -17,11 +17,6 @@ To do:
 * Figure out how we will send data between activities
     - Make some classes implement [Parcelable](https://developer.android.com/reference/android/os/Parcelable.html)?
     - Just send usernames (strings) and indexes (integers)?
-* Figure out exactly what we need when storing location
-    - Just latitude and longitude?
-    - Altitude?
-    - Store whole [Location](https://developer.android.com/reference/android/location/Location.html) object?
-        - But our data is supposed to be as platform-independent as possible
 
 How we might save images:<br>
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
@@ -34,3 +29,6 @@ https://developers.google.com/maps/documentation/android-api/start
 
 How we might do tabs (see note in UI page):<br>
 http://www.mkyong.com/android/android-tablayout-example/
+
+What we might need to convert our location data to:<br>
+[Location](https://developer.android.com/reference/android/location/Location.html)
