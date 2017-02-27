@@ -32,6 +32,8 @@ Suggested methods (besides simple getters/setters) (Omar):[added 2017-02-27]
     - removePost(post:Post) (instead of removePost(index:int))
 
 To do:
+* Use the new SimpleLocation class in place of double arrays
+* Make enumerations to replace mood strings and social context strings
 * Figure out how and where data will be stored locally
     - gson?
     - Class to save/load data?
