@@ -1,3 +1,5 @@
+**Account:** "An arrangement by which a user is given personalized access to a computer, website, or application [...] by entering a username and password"[<sup>7</sup>][7] (in this context, the account has the username and password for accessing MoodCloud and is associated with a profile)
+
 **Emotional state:** Means exactly the same thing as "mood" in this context
 
 **Mood:** "A temporary state of mind or feeling"[<sup>1</sup>][1] \(or the representation of this in MoodCloud)
@@ -22,3 +24,4 @@
 [4]: https://en.oxforddictionaries.com/definition/username "English Oxford Dictionary: Username"
 [5]: https://en.oxforddictionaries.com/definition/user_profile "English Oxford Dictionary: User Profile"
 [6]: https://en.oxforddictionaries.com/definition/post "English Oxford Dictionary: Post"
+[7]: https://en.oxforddictionaries.com/definition/account "English Oxford Dictionary: Account"
