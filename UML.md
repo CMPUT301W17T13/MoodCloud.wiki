@@ -20,6 +20,7 @@ To do:
 * Figure out how we will send data between activities
     - Make some classes implement [Parcelable](https://developer.android.com/reference/android/os/Parcelable.html)?
     - Just send usernames (strings) and indexes (integers)?
+* Move some tests from androidTests to tests?
 
 How we might save images:<br>
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
