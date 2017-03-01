@@ -1,6 +1,7 @@
 # Code
 
 * To do:
+    - Always use this. or only when required?
     - Where is opening curly bracket?
     - Include curly brackets for single-statement loops/control statements?
     - 0 blank lines after method header or 1 blank line?
