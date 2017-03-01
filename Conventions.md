@@ -6,6 +6,6 @@ Will put code conventions here
 
 Will put conventions for doc comments here
 
-# Regular comments
+# Regular Comments
 
 Will put conventions for regular comments here
