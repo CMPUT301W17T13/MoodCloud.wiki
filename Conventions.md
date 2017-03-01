@@ -1,6 +1,8 @@
 # Code
 
 * To do:
+    - Explicitly use @Override for overridden methods?
+    - When to define custom exceptions and when to use exceptions provided by Java
     - Always use this. or only when required?
     - Where is opening curly bracket?
     - Include curly brackets for single-statement loops/control statements?
