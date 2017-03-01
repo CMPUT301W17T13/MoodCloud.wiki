@@ -21,4 +21,6 @@ Will put conventions for doc comments here
 
 # Regular Comments
 
-Will put conventions for regular comments here
+* To do:
+    - Where to use single-line comments
+    - Where to use multiline comments
