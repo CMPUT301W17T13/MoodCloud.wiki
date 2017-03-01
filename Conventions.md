@@ -2,6 +2,10 @@
 
 Will put code conventions here
 
-# Code Documentation
+# Doc Comments
 
-Will put conventions for code documentation here
+Will put conventions for doc comments here
+
+# Regular comments
+
+Will put conventions for regular comments here
