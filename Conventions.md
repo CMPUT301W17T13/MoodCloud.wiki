@@ -1,8 +1,9 @@
 # Code
 
-* Use CamelCase for all identifiers except constants
-* Type identifiers
-* Constants are uppercase with words separated by ...
+* Use CamelCase for all identifiers except constants (including enumeration members)
+* Type identifiers start with an uppercase character
+* Type members start with a lowercase character
+* Constants are uppercase with words separated by an underscore (_)
 * End all [Activity](https://developer.android.com/reference/android/app/Activity.html) class names with
 
 * To do:
