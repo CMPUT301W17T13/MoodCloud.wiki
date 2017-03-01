@@ -1,5 +1,10 @@
 # Code
 
+* Use CamelCase for all identifiers except constants
+* Type identifiers
+* Constants are uppercase with words separated by ...
+* End all [Activity](https://developer.android.com/reference/android/app/Activity.html) class names with
+
 * To do:
     - Explicitly use @Override for overridden methods?
     - When to define custom exceptions and when to use exceptions provided by Java
