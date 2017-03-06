@@ -22,6 +22,9 @@ To do:
     - Just send usernames (strings) and indexes (integers)?
 * Move some tests from androidTests to tests?
 
+Location/distance restrictions for queries in elasticsearch:<br>
+https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-geo-distance-query.html
+
 Date/numeric restrictions for queries in elasticsearch:<br>
 https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-range-query.html
 
