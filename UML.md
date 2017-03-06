@@ -22,6 +22,9 @@ To do:
     - Just send usernames (strings) and indexes (integers)?
 * Move some tests from androidTests to tests?
 
+Date/numeric restrictions for queries in elasticsearch:<br>
+https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-range-query.html
+
 How we might save images:<br>
 https://stackoverflow.com/questions/15214321/saving-pictures-taken-by-camera-in-android-app
 
