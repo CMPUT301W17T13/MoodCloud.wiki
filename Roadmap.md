@@ -7,7 +7,7 @@
 
 ## Week 1 (Deadline 1)
 
-- [ ] [[03.01.01|Use-Cases#03-01-01]] **CreateProfileUsername**
+- [x] [[03.01.01|Use-Cases#03-01-01]] **CreateProfileUsername**
 - [ ] [[01.01.01|Use-Cases#01-01-01]] **AddMoodEvent**
 - [ ] [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 - [ ] [[02.01.01|Use-Cases#02-01-01]] **MoodEventExplanation**
