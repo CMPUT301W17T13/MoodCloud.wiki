@@ -4,16 +4,10 @@
 
 - [x] [[03.01.01|Use-Cases#03-01-01]] **CreateProfileUsername**
 - [ ] [[01.01.01|Use-Cases#01-01-01]] **AddMoodEvent**
-- [ ] [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 - [x] [[02.01.01|Use-Cases#02-01-01]] **MoodEventExplanation**
-- [ ] [[04.01.01|Use-Cases#04-01-01]] **ShowMoodHistory**
+- [x] [[04.01.01|Use-Cases#04-01-01]] **ShowMoodHistory**
 - [ ] [[01.05.01|Use-Cases#01-05-01]] **EditMood**
-- [ ] [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
-- [ ] [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
 - [x] [[01.02.01|Use-Cases#01-02-01]] **EmotionalStates**
-- [ ] [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
-- [ ] [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
-- [ ] [[06.03.01|Use-Cases#06-03-01]] **MoodNameMap**
 - [x] [[02.04.01|Use-Cases#02-04-01]] **MoodEventSocialSituation**
 - [x] [[05.03.01|Use-Cases#05-03-01]] **ShowFollowingUpdates**
 
@@ -26,20 +20,18 @@
 
 - [ ] [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
 - [ ] [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
-
-
+- [ ] [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
+- [ ] [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
+- [ ] [[06.03.01|Use-Cases#06-03-01]] **MoodNameMap**
 - [ ] [[04.02.01|Use-Cases#04-02-01]] **FilterHistoryByWeek**
-
+- [ ] [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 - [ ] [[04.03.01|Use-Cases#04-03-01]] **FilterHistoryByMood**
 - [ ] [[04.04.01|Use-Cases#04-04-01]] **FilterHistoryByReasonWord**
-
 - [ ] [[05.02.01|Use-Cases#05-02-01]] **ConfirmFollowRequest**
-
-
+- [ ] [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
+- [ ] [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
 - [ ] [[05.04.01|Use-Cases#05-04-01]] **ShowRecentWeek**
 - [ ] [[05.05.01|Use-Cases#05-05-01]] **ShowOneEmotion**
-
 - [ ] [[05.06.01|Use-Cases#05-06-01]] **ShowWord**
 - [ ] [[06.04.01|Use-Cases#06-04-01]] **MoodMapDistance**
-
 - [ ] [[07.01.01|Use-Cases#07-01-01]] **EditOffline**
