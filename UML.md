@@ -42,3 +42,10 @@ http://www.mkyong.com/android/android-tablayout-example/
 
 What we might need to convert our location data to:<br>
 [Location](https://developer.android.com/reference/android/location/Location.html)
+
+---"Wow factor" suggestions---
+1. activity graph available for own user (or perhaps followed users) showing post frequency/volume by date/time
+2. mood correlation graphs; shows frequency/volume of posts with a certain commonality (eg. mood) by date/time/location/etc
+3. "user active X hours ago"; time since last active shown on user profile
+4. "user active near you"; notification or added text field on followed user profile showing that user is active and within a certain distance of local user
+5. suggested users to follow; users are suggested for following based on email addresses/phone numbers of phone contacts
