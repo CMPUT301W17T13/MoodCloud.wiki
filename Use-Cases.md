@@ -231,7 +231,7 @@
 **Exception**: User has no posted mood events from the most recent week to display
 - Empty list is displayed in home page
            
-##<a name="04-03-01" />04.03.01#
+##<a name="04-03-01" />04.03.01 #
 
 **Use Case Name**: FilterHistoryByMood
 
