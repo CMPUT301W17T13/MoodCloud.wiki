@@ -18,17 +18,17 @@
 * To do: weekly schedule
 * Note: I'm pushing all filter stuff here (among other things)
 
-- [ ] [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
+- [ ] T [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
 - [ ] [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
 - [ ] [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
 - [ ] [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
 - [ ] [[06.03.01|Use-Cases#06-03-01]] **MoodNameMap**
 - [ ] [[04.02.01|Use-Cases#04-02-01]] **FilterHistoryByWeek**
-- [ ] [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
+- [x] T [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 - [ ] [[04.03.01|Use-Cases#04-03-01]] **FilterHistoryByMood**
 - [ ] [[04.04.01|Use-Cases#04-04-01]] **FilterHistoryByReasonWord**
-- [ ] [[05.02.01|Use-Cases#05-02-01]] **ConfirmFollowRequest**
-- [ ] [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
+- [ ] T [[05.02.01|Use-Cases#05-02-01]] **ConfirmFollowRequest**
+- [ ] T [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
 - [ ] [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
 - [ ] [[05.04.01|Use-Cases#05-04-01]] **ShowRecentWeek**
 - [ ] [[05.05.01|Use-Cases#05-05-01]] **ShowOneEmotion**
