@@ -3,7 +3,7 @@
 **Monday, 13 March 2017**
 
 - [x] [[03.01.01|Use-Cases#03-01-01]] **CreateProfileUsername**
-- [ ] [[01.01.01|Use-Cases#01-01-01]] **AddMoodEvent**
+- [x] [[01.01.01|Use-Cases#01-01-01]] **AddMoodEvent**
 - [x] [[02.01.01|Use-Cases#02-01-01]] **MoodEventExplanation**
 - [x] [[04.01.01|Use-Cases#04-01-01]] **ShowMoodHistory**
 - [ ] [[01.05.01|Use-Cases#01-05-01]] **EditMood**
