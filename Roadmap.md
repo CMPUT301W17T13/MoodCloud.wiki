@@ -29,7 +29,7 @@
 - [ ] EO [[04.04.01|Use-Cases#04-04-01]] **FilterHistoryByReasonWord**
 - [ ] T [[05.02.01|Use-Cases#05-02-01]] **ConfirmFollowRequest**
 - [ ] T [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
-- [ ] T [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
+- [ ] A [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
 - [ ] EO [[05.04.01|Use-Cases#05-04-01]] **ShowRecentWeek**
 - [ ] EO [[05.05.01|Use-Cases#05-05-01]] **ShowOneEmotion**
 - [ ] EO [[05.06.01|Use-Cases#05-06-01]] **ShowWord**
