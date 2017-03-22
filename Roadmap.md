@@ -18,7 +18,7 @@
 * To do: weekly schedule
 * Note: I'm pushing all filter stuff here (among other things)
 
-- [ ] T [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
+- [x] T [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
 - [ ] _ [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
 - [ ] M [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
 - [ ] M [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
