@@ -21,8 +21,8 @@
 - [x] T [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
 - [ ] _ [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
 - [ ] M [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
-- [ ] M [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
-- [ ] M [[06.03.01|Use-Cases#06-03-01]] **MoodNameMap**
+- [x ] M [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
+- [x ] M [[06.03.01|Use-Cases#06-03-01]] **MoodNameMap**
 - [ ] EO [[04.02.01|Use-Cases#04-02-01]] **FilterHistoryByWeek**
 - [x] T [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 - [ ] EO [[04.03.01|Use-Cases#04-03-01]] **FilterHistoryByMood**
