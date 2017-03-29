@@ -12,6 +12,8 @@
 
 # Deadline 2: Final Prototype
 
+- [ ] bullet
+
 **Monday, 3 April 2017**
 
 - [ ] bullet
