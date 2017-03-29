@@ -10,6 +10,7 @@
 - [x] [[01.02.01|Use-Cases#01-02-01]] **EmotionalStates**
 - [x] [[02.04.01|Use-Cases#02-04-01]] **MoodEventSocialSituation**
 - [x] [[05.03.01|Use-Cases#05-03-01]] **ShowFollowingUpdates**
+- [X] A [[01.05.01|Use-Cases#01-05-01]] **EditMood**
 
 # Deadline 2: Final Prototype
 
