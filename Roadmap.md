@@ -14,7 +14,7 @@
 
 - [ ] bullet
 
-**Monday, 3 April 2017**
+
 
 - [ ] bullet
 
