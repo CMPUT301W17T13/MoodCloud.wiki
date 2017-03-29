@@ -14,6 +14,8 @@
 
 **Monday, 3 April 2017**
 
+[ ] bullet
+
 - [x] A [[01.05.01|Use-Cases#01-05-01]] **EditMood**
 - [x] T [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
 - [x] M [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
