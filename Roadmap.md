@@ -30,6 +30,6 @@
 - [x] EO [[04.03.01|Use-Cases#04-03-01]] **FilterHistoryByMood**
 * [x] EO [[04.04.01|Use-Cases#04-04-01]] **FilterHistoryByReasonWord**
 - [ ] EO [[05.04.01|Use-Cases#05-04-01]] **ShowRecentWeek**
-* [ ] EO [[05.05.01|Use-Cases#05-05-01]] **ShowOneEmotion**
-- [ ] EO [[05.06.01|Use-Cases#05-06-01]] **ShowWord**
+* [x] EO [[05.05.01|Use-Cases#05-05-01]] **ShowOneEmotion**
+- [x] EO [[05.06.01|Use-Cases#05-06-01]] **ShowWord**
 * [ ] M [[06.04.01|Use-Cases#06-04-01]] **MoodMapDistance**
