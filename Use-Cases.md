@@ -475,4 +475,7 @@
 **Alternative Flow**:
 - The user may also choose to cancel 
 - The system does not save the updates of the mood event locally
-- The system goes back to the mood event detail view       
+- The system goes back to the mood event detail view   
+
+##Wow Factor##
+    
