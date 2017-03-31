@@ -256,7 +256,7 @@
 **Exception**: User has no posted mood events associated with the specified emotional state
 - Empty list is displayed in the home page
            
-## <a name="04-04-01" />04.04.01#
+## <a name="04-04-01" />04.04.01 #
 
 **Use Case Name**: FilterHistoryByReasonWord
 
@@ -281,7 +281,7 @@
 **Exception**: User has no posted mood events with reason why text containing the specified word
 - Empty list is displayed
            
-## <a name="05-01-01" />05.01.01#
+## <a name="05-01-01" />05.01.01 #
 
 **Use Case Name**: SendFollowRequest
 
@@ -301,7 +301,7 @@
 - User selects "request follow" option on desired item
 - System sends follow request, "request sent" notification displayed
 
-## <a name="05-02-01" />05.02.01#
+## <a name="05-02-01" />05.02.01 #
 
 **Use Case Name**: ConfirmFollowRequest
 
@@ -323,7 +323,7 @@
 - User selects deny option
 - Request is removed from list of active follow requests, updates are not made available to following user
 
-## <a name="05-03-01" />05.03.01#
+## <a name="05-03-01" />05.03.01 #
 
 **Use Case Name**: ShowFollowingUpdates
 
@@ -338,7 +338,7 @@
 **Exception**: User has not followed any other users
 - Empty list is displayed
 
-## <a name="05-04-01" />05.04.01#
+## <a name="05-04-01" />05.04.01 #
 
 **Use Case Name**: ShowRecentWeek
 
@@ -354,7 +354,7 @@
 - Show a message that tells the user no result is found 
 - Return to the original following list  
 
-## <a name="05-05-01" />05.05.01#
+## <a name="05-05-01" />05.05.01 #
 
 **Use Case Name**: ShowOneEmotion
 
@@ -375,7 +375,7 @@
 - Show a message that tells the user no result is found 
 - Return to the original following list
 
-## <a name="05-06-01" />05.06.01#
+## <a name="05-06-01" />05.06.01 #
 
 **Use Case Name**: ShowWord
 
@@ -391,7 +391,7 @@
 - Show a message that tells the user no result is found
 - Return to the original following list
 
-## <a name="06-01-01" />06.01.01#
+## <a name="06-01-01" />06.01.01 #
 
 **Use Case Name**: AttachLocation
 
@@ -401,7 +401,7 @@
 
 **Postcondition**: On success, user's mood event with current location as well as other details are displayed
 
-## <a name="06-02-01" />06.02.01#
+## <a name="06-02-01" />06.02.01 #
 
 **Use Case Name**: MoodMap
 
@@ -417,7 +417,7 @@
 - Show a message that tells the user no result is found
 - Return to the original following list
 
-## <a name="06-03-01" />06.03.01#
+## <a name="06-03-01" />06.03.01 #
 
 **Use Case Name**: MoodNameMap
 
@@ -434,7 +434,7 @@
 - Show a message that tells the user no result is found
 - Return to the original following list
 
-## <a name="06-04-01" />06.04.01#
+## <a name="06-04-01" />06.04.01 #
 
 **Use Case Name**: MoodMapDistance
 
@@ -451,7 +451,7 @@
 - Show a message that tells the user no result is found
 - Return to the original following list
 
-## <a name="07-01-01" />07.01.01#
+## <a name="07-01-01" />07.01.01 #
 
 **Use Case Name**: EditOffline
 
@@ -477,5 +477,5 @@
 - The system does not save the updates of the mood event locally
 - The system goes back to the mood event detail view   
 
-## Wow Factor#
+## Wow Factor #
     
