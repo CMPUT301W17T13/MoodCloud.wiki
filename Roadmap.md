@@ -26,10 +26,10 @@
 
 * [x] A [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
 - [x] M [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
-* [ ] EO [[04.02.01|Use-Cases#04-02-01]] **FilterHistoryByWeek**
+* [x] EO [[04.02.01|Use-Cases#04-02-01]] **FilterHistoryByWeek**
 - [x] EO [[04.03.01|Use-Cases#04-03-01]] **FilterHistoryByMood**
 * [x] EO [[04.04.01|Use-Cases#04-04-01]] **FilterHistoryByReasonWord**
-- [ ] EO [[05.04.01|Use-Cases#05-04-01]] **ShowRecentWeek**
+- [x] EO [[05.04.01|Use-Cases#05-04-01]] **ShowRecentWeek**
 * [x] EO [[05.05.01|Use-Cases#05-05-01]] **ShowOneEmotion**
 - [x] EO [[05.06.01|Use-Cases#05-06-01]] **ShowWord**
 * [ ] M [[06.04.01|Use-Cases#06-04-01]] **MoodMapDistance**
