@@ -24,8 +24,8 @@
 * [x] A [[07.01.01|Use-Cases#07-01-01]] **EditOffline**
 - [x] T [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
 
-* [ ] A [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
-- [ ] M [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
+* [x] A [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
+- [x] M [[06.01.01|Use-Cases#06-01-01]] **AttachLocation**
 * [ ] EO [[04.02.01|Use-Cases#04-02-01]] **FilterHistoryByWeek**
 - [x] EO [[04.03.01|Use-Cases#04-03-01]] **FilterHistoryByMood**
 * [x] EO [[04.04.01|Use-Cases#04-04-01]] **FilterHistoryByReasonWord**
