@@ -91,7 +91,7 @@
 - On the detailed mood event view, the user selects the delete option
 - The system removes the mood event from the user mood history
 
-## <a name="02-01-01" />02.01.01#
+## <a name="02-01-01" />02.01.01 #
 
 **Use Case Name**: MoodEventExplanation
 
@@ -115,7 +115,7 @@
 **Exceptions**:
 - If the system deems the explanation inappropriate, the system tells the user to change the explanation
 
-## <a name="02-02-01" />02.02.01 and <a name="02-03-01" />02.03.01#
+## <a name="02-02-01" />02.02.01 and <a name="02-03-01" />02.03.01 #
 
 **Use Case Name**: MoodEventPhotograph
 
@@ -148,7 +148,7 @@
 - The system discards the image and asks the user to select a smaller sized image
 - (Or the system could automatically change the size of the image if a large image is selected)
 
-## <a name="02-04-01" />02.04.01#
+## <a name="02-04-01" />02.04.01 #
 
 **Use Case Name**: MoodEventSocialSituation
 
@@ -174,7 +174,7 @@
 - The system removes the original social situation (if one existed previously)
 - Or the system does not add a social situation (if none existed previously)
 
-## <a name="03-01-01" />03.01.01#
+## <a name="03-01-01" />03.01.01 #
 
 **Use Case Name**: CreateProfileUsername
 
@@ -195,7 +195,7 @@
 **Exception**: If the submitted username is not available
 - Display massage alerting the user that the chosen username is taken
            
-## <a name="04-01-01" />04.01.01#
+## <a name="04-01-01" />04.01.01 #
 
 **Use Case Name**: ShowMoodHistory
 
@@ -210,7 +210,7 @@
 **Exception**: User has no posted mood events to display
 - Empty list is displayed in home page
            
-## <a name="04-02-01" />04.02.01#
+## <a name="04-02-01" />04.02.01 #
 
 **Use Case Name**: FilterHistoryByWeek
 
