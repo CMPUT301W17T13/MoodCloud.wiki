@@ -75,7 +75,7 @@
 - The system does not update the mood event
 - The system goes back to the mood event detail view
 
-##<a name="01-06-01" />01.06.01 #
+## <a name="01-06-01" />01.06.01 #
 
 **Use Case Name**: DeleteMoodEvent
 
