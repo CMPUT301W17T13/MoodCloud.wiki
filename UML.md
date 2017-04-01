@@ -1,7 +1,5 @@
 ![](https://github.com/CMPUT301W17T13/MoodCloud/blob/master/doc/UML.png)
 
-To do:(https://developer.android.com/reference/android/os/Parcelable.html)?
-
 Distance calculator:<br>
 http://www.nhc.noaa.gov/gccalc.shtml
 
