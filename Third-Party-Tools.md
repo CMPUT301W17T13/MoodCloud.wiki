@@ -12,3 +12,9 @@ Unless required by applicable law or agreed to in writing, software distributed 
 http://www.androidhive.info/2016/01/android-working-with-recycler-view/ 
 
 This was adapted for the lists of posts or profiles in FollowingActivity, NewsfeedActivity, and ViewProfileActivity
+
+#simpleUMLCE
+
+https://plugins.jetbrains.com/plugin/4946-simpleumlce
+
+This helped generated the UML for MoodCLoud.
