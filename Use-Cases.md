@@ -478,4 +478,28 @@
 - The system goes back to the mood event detail view   
 
 ## Wow Factor #
+
+**Use Case Name**: MoodStats
+
+**Goal**: An expansion of search and filter: Show stats or graph when searching or filtering
+
+**Trigger**: User does a normal search or User selects to see the search graph 
+
+**Precondition**: The user is searching
+
+**Postcondition**: On success, the appropriate stats are shown:
+- show most common mood if mood not part of filter
+- show count of posts if mood is part of filter
+- OR show a graph of the percents of the moods 
+
+**Basic Flow**:
+- The user selects the basic search
+- The system provides the appropriate stats at the top of the results list
+
+**Alternative Flow**:
+- The user selects to show graph
+- The user is only able to select show graph if mood is not a part of the filter
+- A graph is shown with the counts of the moods
+
+
     
