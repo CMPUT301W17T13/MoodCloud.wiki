@@ -8,6 +8,8 @@
 * Update storyboard and UI mockup
     - There are minor differences in the finished product
 * Reorganize UML class diagram and add notes to it
+* Change how the controller classes handle requesting more objects via elasticsearch because pagination is expensive
+    - https://www.elastic.co/guide/en/elasticsearch/guide/current/pagination.html
 * If one or two location fields empty (but not all three) show an error message to the user instead of ignoring all three fields
     - Maybe if altitude is empty, assign an altitude of 0.0
 
