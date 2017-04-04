@@ -13,6 +13,7 @@
 * Support profile pictures (as shown in original UI mockup)
     - Support for trigger images for posts was finished before the deadline
 * Fixed crash when trying to sign in with non-existent username
+* Fixed: user was able to delete a decimal point in a location field to end up with invalid value
 
 # Deadline 1: Half-Way Prototype
 
