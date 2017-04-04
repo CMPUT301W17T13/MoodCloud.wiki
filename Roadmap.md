@@ -1,5 +1,6 @@
 To do:
 * Implement offline editing
+    - Some code written for this
 * Finish map functionality
     - Filtering by distance, getting current location, and entering custom location are done
 * Support profile pictures (as shown in original UI mockup)
