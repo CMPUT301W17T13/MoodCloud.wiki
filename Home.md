@@ -8,4 +8,4 @@ UI changes since promotional video made:
 * Removed "Got Location!" message
     - Done before deadline
 * Shortened text displayed in the "follow" button
-    - Done some before deadline, some after
+    - Done some button states before deadline, some after
