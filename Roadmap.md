@@ -1,4 +1,4 @@
-To do:
+**To do:**
 * Implement offline editing
     - Some code written for this
 * Finish map functionality
@@ -9,7 +9,7 @@ To do:
     - There are minor differences in the finished product
 * Reorganize UML class diagram and add notes to it
 
-Finished after deadline:
+**Finished after deadline:**
 * Support profile pictures (as shown in original UI mockup)
     - Support for trigger images for posts was finished before the deadline
 * Fixed crash when trying to sign in with non-existent username
