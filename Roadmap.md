@@ -1,6 +1,7 @@
 To do:
 * Implement offline editing
 * Finish map functionality
+    - Filtering by distance is done
 * Support profile pictures (as shown in original UI mockup)
 
 # Deadline 1: Half-Way Prototype
