@@ -5,10 +5,12 @@ To do:
     - Filtering by distance, getting current location, and entering custom location are done
 * Fix lag (probably caused by threading issues)
 * Make tabs actual tabs (instead of buttons)
-* Support profile pictures (as shown in original UI mockup)
-    - Finished now (after deadline)
 * Update storyboard and UI mockup
     - There are minor differences in the finished product
+
+Finished after deadline:
+* Support profile pictures (as shown in original UI mockup)
+    - Support for trigger images for posts was finished before the deadline
 
 # Deadline 1: Half-Way Prototype
 
