@@ -8,6 +8,7 @@ To do:
 * Support profile pictures (as shown in original UI mockup)
     - Finished now (after deadline)
 * Update storyboard and UI mockup
+    - There are minor differences in the finished product
 
 # Deadline 1: Half-Way Prototype
 
