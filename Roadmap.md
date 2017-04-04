@@ -1,3 +1,8 @@
+To do:
+* Implement offline editing
+* Finish map functionality
+* Support profile pictures (as shown in original UI mockup)
+
 # Deadline 1: Half-Way Prototype
 
 **Monday, 13 March 2017**
@@ -16,12 +21,12 @@
 
 - [x] A [[01.05.01|Use-Cases#01-05-01]] **EditMood**
 * [x] T [[01.03.01|Use-Cases#01-03-01]] **EmotionalDepiction**
-- [x] M [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
+- [ ] M [[06.02.01|Use-Cases#06-02-01]] **MoodMap**
 * [x] M [[06.03.01|Use-Cases#06-03-01]] **MoodNameMap**
 - [x] T [[01.04.01|Use-Cases#01-04-01]] **ViewMoodEvent**
 * [x] T [[05.02.01|Use-Cases#05-02-01]] **ConfirmFollowRequest**
 - [x] T [[05.01.01|Use-Cases#05-01-01]] **SendFollowRequest**
-* [x] A [[07.01.01|Use-Cases#07-01-01]] **EditOffline**
+* [ ] A [[07.01.01|Use-Cases#07-01-01]] **EditOffline**
 - [x] T [[01.06.01|Use-Cases#01-06-01]] **DeleteMoodEvent**
 
 * [x] A [[02.02.01|Use-Cases#02-02-01]]/[[02.03.01|Use-Cases#02-03-01]] **MoodEventPhotograph**
