@@ -3,7 +3,7 @@ To do:
 * Finish map functionality
     - Filtering by distance, getting current location, and entering custom location are done
 * Support profile pictures (as shown in original UI mockup)
-    - Trigger images for posts is done
+    - Support for trigger images for posts is done
 
 # Deadline 1: Half-Way Prototype
 
