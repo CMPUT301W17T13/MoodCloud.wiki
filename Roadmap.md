@@ -1,8 +1,6 @@
 **To do:**
 * Implement offline editing
     - Some code written for this
-* Finish map functionality
-    - Filtering by distance, getting current location, and entering custom location are done
 * Fix lag (probably caused by threading issues)
 * Make tabs actual tabs (instead of buttons)
 * Update storyboard and UI mockup
@@ -14,6 +12,8 @@
     - Maybe if altitude is empty, assign an altitude of 0.0
 
 **Finished after deadline:**
+* Finish map functionality
+    - Filtering by distance, getting current location, and entering custom location were done before the deadline
 * Support profile pictures (as shown in original UI mockup)
     - Support for trigger images for posts was finished before the deadline
 * Fixed crash when trying to sign in with non-existent username
