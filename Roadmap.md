@@ -1,7 +1,7 @@
 To do:
 * Implement offline editing
 * Finish map functionality
-    - Filtering by distance is done
+    - Filtering by distance, getting current location, and entering custom location are done
 * Support profile pictures (as shown in original UI mockup)
     - Trigger images for posts is done
 
