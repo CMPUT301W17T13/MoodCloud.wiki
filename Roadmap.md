@@ -8,11 +8,16 @@
 * Update storyboard and UI mockup
     - There are minor differences in the finished product
 * Reorganize UML class diagram and add notes to it
+* If one or two location fields empty (but not all three) show an error message to the user instead of ignoring all three fields
+    - Maybe if altitude is empty, assign an altitude of 0.0
 
 **Finished after deadline:**
 * Support profile pictures (as shown in original UI mockup)
     - Support for trigger images for posts was finished before the deadline
 * Fixed crash when trying to sign in with non-existent username
+* Fixed: user could leave 1 or 2 location fields empty and program would still try to create a location from the fields
+    - This was not a problem if all three fields were empty
+    - #BooleanLogicFail
 * Fixed: user was able to delete a decimal point in a location field to end up with an invalid value
 
 # Deadline 1: Half-Way Prototype
