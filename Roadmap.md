@@ -7,6 +7,7 @@ To do:
 * Make tabs actual tabs (instead of buttons)
 * Support profile pictures (as shown in original UI mockup)
     - Finished now (after deadline)
+* Update storyboard and UI mockup
 
 # Deadline 1: Half-Way Prototype
 
