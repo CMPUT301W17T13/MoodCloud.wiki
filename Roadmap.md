@@ -3,6 +3,8 @@ To do:
     - Some code written for this
 * Finish map functionality
     - Filtering by distance, getting current location, and entering custom location are done
+* Fix lag (probably caused by threading issues)
+* Make tabs actual tabs (instead of buttons)
 * Support profile pictures (as shown in original UI mockup)
     - Support for trigger images for posts is done
 
