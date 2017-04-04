@@ -11,6 +11,7 @@ To do:
 Finished after deadline:
 * Support profile pictures (as shown in original UI mockup)
     - Support for trigger images for posts was finished before the deadline
+* Fixed crash when trying to sign in with non-existent username
 
 # Deadline 1: Half-Way Prototype
 
