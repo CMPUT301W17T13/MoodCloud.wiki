@@ -6,7 +6,7 @@ To do:
 * Fix lag (probably caused by threading issues)
 * Make tabs actual tabs (instead of buttons)
 * Support profile pictures (as shown in original UI mockup)
-    - Support for trigger images for posts is done
+    - Finished now (after deadline)
 
 # Deadline 1: Half-Way Prototype
 
