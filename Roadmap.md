@@ -7,6 +7,7 @@ To do:
 * Make tabs actual tabs (instead of buttons)
 * Update storyboard and UI mockup
     - There are minor differences in the finished product
+* Reorganize UML class diagram and add notes to it
 
 Finished after deadline:
 * Support profile pictures (as shown in original UI mockup)
