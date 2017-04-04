@@ -3,6 +3,7 @@ To do:
 * Finish map functionality
     - Filtering by distance is done
 * Support profile pictures (as shown in original UI mockup)
+    - Trigger images for posts is done
 
 # Deadline 1: Half-Way Prototype
 
