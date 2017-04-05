@@ -5,6 +5,7 @@ Promotional video: https://youtu.be/ukRgjxrPhEo
 UI changes since promotional video made:
 * Profile images implemented (and displayed in various locations)
     - Done after deadline
+* Added intuitive location picker
 * Removed "Got Location!" message
     - Done before deadline
 * Shortened text displayed in the "follow" button
