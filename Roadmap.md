@@ -21,6 +21,7 @@
     - This was not a problem if all three fields were empty
     - #BooleanLogicFail
 * Fixed: user was able to delete a decimal point in a location field to end up with an invalid value
+* Fixed back button issue in activity for viewing follow requests
 
 # Deadline 1: Half-Way Prototype
 
