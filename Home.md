@@ -11,3 +11,4 @@ UI changes since promotional video made:
     - Done after deadline
 * Added intuitive location picker
     - Done after deadline
+* Minor layout tweaks
